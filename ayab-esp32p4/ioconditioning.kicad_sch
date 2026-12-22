@@ -4697,7 +4697,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:PinHeader_2x04_P2.54mm_Vertical"
+		(property "Footprint" "Library:PinHeader_2x04_P2.54mm_Vertical_SMD"
 			(at 48.26 116.84 0)
 			(effects
 				(font
@@ -4733,7 +4733,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "A2541WV-2x4P"
+		(property "OEM PN" "HX PZ2.54-2x4P TP"
 			(at 48.26 116.84 0)
 			(effects
 				(font
@@ -4742,7 +4742,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "CJT(Changjiang Connectors)"
+		(property "OEM" "hanxia"
 			(at 48.26 116.84 0)
 			(effects
 				(font
@@ -4751,7 +4751,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C225519"
+		(property "LCSC ID" "C32713284"
 			(at 48.26 116.84 0)
 			(effects
 				(font
@@ -4760,7 +4760,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "649-67997-108HLF "
+		(property "Mouser PN" ""
 			(at 48.26 116.84 0)
 			(effects
 				(font
@@ -5249,7 +5249,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:PinHeader_2x04_P2.54mm_Vertical"
+		(property "Footprint" "Library:PinHeader_2x04_P2.54mm_Vertical_SMD"
 			(at 165.1 116.84 0)
 			(effects
 				(font
@@ -5285,7 +5285,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "A2541WV-2x4P"
+		(property "OEM PN" "HX PZ2.54-2x4P TP"
 			(at 165.1 116.84 0)
 			(effects
 				(font
@@ -5294,7 +5294,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "CJT(Changjiang Connectors)"
+		(property "OEM" "hanxia"
 			(at 165.1 116.84 0)
 			(effects
 				(font
@@ -5303,7 +5303,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C225519"
+		(property "LCSC ID" "C32713284"
 			(at 165.1 116.84 0)
 			(effects
 				(font
@@ -5312,7 +5312,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "649-67997-108HLF "
+		(property "Mouser PN" ""
 			(at 165.1 116.84 0)
 			(effects
 				(font

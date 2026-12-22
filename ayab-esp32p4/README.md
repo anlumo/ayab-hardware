@@ -9,10 +9,18 @@ Controller board for Brother knitting machines, built around a [Waveshare ESP32-
 | Part | Note |
 | --- | --- |
 | ESP32-P4-WIFI6-DB-**UM** (SKU 35806) | "U": socket for an external antenna, "M": pins already soldered |
-| 2 sockets 1x20, 2.54 mm, 8.5 mm high (J203, J204) | LCSC C2905423 |
 | Waveshare 8.8-DSI-TOUCH-A | optional display |
 
-The USB-C connector of the module points to the right. The first tall part in line with it, the coil L601 (8 mm high), is 32 mm away. The capacitors in between are 7 mm high, below the plug. Use only a "U" version: there is ground copper under the radio end, so a module with a PCB antenna would have poor reception. Display, touch, USB and antenna connect to the module, not to this board.
+The USB-C connector of the module points to the right. The first tall part in line with it, the coil L601 (8 mm high), is 32 mm away. The capacitors in between are at most 8.1 mm high, below the plug. Use only a "U" version: there is ground copper under the radio end, so a module with a PCB antenna would have poor reception. Display, touch, USB and antenna connect to the module, not to this board.
+
+## Parts lists
+
+All SMD parts are placed by JLCPCB, all through-hole parts are soldered by hand.
+
+- `assembly/jlcpcb-bom.csv`: SMD parts, all from the JLCPCB in-stock library
+- `assembly/mouser-bom.csv`: connectors and module sockets. Only the connector set of your machine is needed. The Hirose HNC2 connectors (J403, J404, J405, J408) are for KH910/950 only and are being discontinued by the manufacturer.
+
+J602 and J604 (power connectors of the machine) are in neither list, the project has no part number for them.
 
 ## Differences from AYAB-ESP32 rev C
 
@@ -21,6 +29,7 @@ The USB-C connector of the module points to the right. The first tall part in li
 - Rectangular outline: the antenna notch of the ESP32-S3 is gone.
 - 5V supply set to 5.08V (R608 4k7, R606 1k5), because the display needs 4.75V to 5.30V. An ideal diode (Q602, Q603) replaces the Schottky diode, so the drop is much smaller. It keeps the USB power of the module out of the 12V supply.
 - Wider 12V track to the 5V regulator (was 0.25 mm).
+- SMD instead of through-hole: the 220uF capacitors, the headers J701, J702 and J806 (now vertical) and the user button (now pressed from above). J702 sits next to the user button.
 - Filter capacitors C705 and C706 of the analog sensors sit next to the module.
 
 ## Pin map

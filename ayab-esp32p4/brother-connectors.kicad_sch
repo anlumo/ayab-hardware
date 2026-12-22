@@ -4680,7 +4680,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "X2564WV-03-N0SN"
+		(property "OEM PN" "22-03-5035"
 			(at 242.57 110.49 0)
 			(effects
 				(font
@@ -4689,7 +4689,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "XKB Connectivity"
+		(property "OEM" "Molex"
 			(at 242.57 110.49 0)
 			(effects
 				(font
@@ -4698,7 +4698,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C397419"
+		(property "LCSC ID" ""
 			(at 242.57 110.49 0)
 			(effects
 				(font
@@ -4707,7 +4707,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "538-22-03-5035 "
+		(property "Mouser PN" "538-22-03-5035"
 			(at 242.57 110.49 0)
 			(effects
 				(font
@@ -4863,7 +4863,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "A2004WV-5P"
+		(property "OEM PN" "53014-0510"
 			(at 63.5 135.89 0)
 			(effects
 				(font
@@ -4872,7 +4872,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "CJT(Changjiang Connectors)"
+		(property "OEM" "Molex"
 			(at 63.5 135.89 0)
 			(effects
 				(font
@@ -4881,7 +4881,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C225243"
+		(property "LCSC ID" ""
 			(at 63.5 135.89 0)
 			(effects
 				(font
@@ -4890,7 +4890,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "538-53014-0510 "
+		(property "Mouser PN" "538-53014-0510"
 			(at 63.5 135.89 0)
 			(effects
 				(font
@@ -4988,7 +4988,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "A2004WV-3P"
+		(property "OEM PN" "53014-0310"
 			(at 63.5 107.95 0)
 			(effects
 				(font
@@ -4997,7 +4997,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "CJT(Changjiang Connectors)"
+		(property "OEM" "Molex"
 			(at 63.5 107.95 0)
 			(effects
 				(font
@@ -5006,7 +5006,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C225241"
+		(property "LCSC ID" ""
 			(at 63.5 107.95 0)
 			(effects
 				(font
@@ -5015,7 +5015,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "538-53014-0310 "
+		(property "Mouser PN" "538-53014-0310"
 			(at 63.5 107.95 0)
 			(effects
 				(font
@@ -5208,7 +5208,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "HNC2-2.5P-3DS(02)	"
+		(property "OEM PN" "HNC2-2.5P-3DS(55)"
 			(at 152.4 107.95 0)
 			(effects
 				(font
@@ -5226,7 +5226,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "798-HNC2-2.5P-3DS55 "
+		(property "Mouser PN" "798-HNC2-2.5P-3DS55"
 			(at 152.4 107.95 0)
 			(effects
 				(font
@@ -5317,7 +5317,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "HNC2-2.5P-8DS(02)"
+		(property "OEM PN" "HNC2-2.5P-8DS(55)"
 			(at 152.4 77.47 0)
 			(effects
 				(font
@@ -5335,7 +5335,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "798-HNC2-2.5P-8DS55 "
+		(property "Mouser PN" "798-HNC2-2.5P-8DS55"
 			(at 152.4 77.47 0)
 			(effects
 				(font
@@ -5507,7 +5507,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "A2506WV-10P"
+		(property "OEM PN" "22-03-5105"
 			(at 242.57 52.07 0)
 			(effects
 				(font
@@ -5516,7 +5516,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "HR(Joint Tech Elec)"
+		(property "OEM" "Molex"
 			(at 242.57 52.07 0)
 			(effects
 				(font
@@ -5525,7 +5525,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "538-22-03-5105 "
+		(property "Mouser PN" "538-22-03-5105"
 			(at 242.57 52.07 0)
 			(effects
 				(font
@@ -5871,7 +5871,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "HNC2-2.5P-10DS(02)"
+		(property "OEM PN" "HNC2-2.5P-10DS(55)"
 			(at 152.4 49.53 0)
 			(effects
 				(font
@@ -5889,7 +5889,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "798-HNC22.5P10DS55 "
+		(property "Mouser PN" "798-HNC22.5P10DS55"
 			(at 152.4 49.53 0)
 			(effects
 				(font
@@ -6001,7 +6001,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "A2004WV-8P"
+		(property "OEM PN" "53014-0810"
 			(at 63.5 77.47 0)
 			(effects
 				(font
@@ -6010,7 +6010,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "CJT(Changjiang Connectors)"
+		(property "OEM" "Molex"
 			(at 63.5 77.47 0)
 			(effects
 				(font
@@ -6019,7 +6019,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C225246"
+		(property "LCSC ID" ""
 			(at 63.5 77.47 0)
 			(effects
 				(font
@@ -6028,7 +6028,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "538-53014-0810 "
+		(property "Mouser PN" "538-53014-0810"
 			(at 63.5 77.47 0)
 			(effects
 				(font
@@ -6200,7 +6200,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "A2506WV-08P"
+		(property "OEM PN" "22-03-5085"
 			(at 242.57 80.01 0)
 			(effects
 				(font
@@ -6209,7 +6209,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "HR(Joint Tech Elec)"
+		(property "OEM" "Molex"
 			(at 242.57 80.01 0)
 			(effects
 				(font
@@ -6218,7 +6218,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C476906"
+		(property "LCSC ID" ""
 			(at 242.57 80.01 0)
 			(effects
 				(font
@@ -6227,7 +6227,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "538-22-03-5085 "
+		(property "Mouser PN" "538-22-03-5085"
 			(at 242.57 80.01 0)
 			(effects
 				(font
@@ -6399,7 +6399,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "HNC2-2.5P-10DS(02)"
+		(property "OEM PN" "HNC2-2.5P-10DS(55)"
 			(at 152.4 130.81 0)
 			(effects
 				(font
@@ -6417,7 +6417,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "798-HNC22.5P10DS55 "
+		(property "Mouser PN" "798-HNC22.5P10DS55"
 			(at 152.4 130.81 0)
 			(effects
 				(font
@@ -6594,7 +6594,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "CNJMA2004WV-10P"
+		(property "OEM PN" "53014-1010"
 			(at 63.5 49.53 0)
 			(effects
 				(font
@@ -6603,7 +6603,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "CNJM"
+		(property "OEM" "Molex"
 			(at 63.5 49.53 0)
 			(effects
 				(font
@@ -6612,7 +6612,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C2834606"
+		(property "LCSC ID" ""
 			(at 63.5 49.53 0)
 			(effects
 				(font
@@ -6621,7 +6621,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "538-53014-1010 "
+		(property "Mouser PN" "538-53014-1010"
 			(at 63.5 49.53 0)
 			(effects
 				(font
@@ -6733,7 +6733,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "X2564WV-05-N0SN"
+		(property "OEM PN" "22-03-5055"
 			(at 242.57 138.43 0)
 			(effects
 				(font
@@ -6742,7 +6742,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "XKB Connectivity"
+		(property "OEM" "Molex"
 			(at 242.57 138.43 0)
 			(effects
 				(font
@@ -6751,7 +6751,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C707030"
+		(property "LCSC ID" ""
 			(at 242.57 138.43 0)
 			(effects
 				(font
@@ -6760,7 +6760,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "538-22-03-5055 "
+		(property "Mouser PN" "538-22-03-5055"
 			(at 242.57 138.43 0)
 			(effects
 				(font
@@ -6924,7 +6924,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "A2004WV-3P"
+		(property "OEM PN" "53014-0310"
 			(at 63.5 120.65 0)
 			(effects
 				(font
@@ -6933,7 +6933,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "CJT(Changjiang Connectors)"
+		(property "OEM" "Molex"
 			(at 63.5 120.65 0)
 			(effects
 				(font
@@ -6942,7 +6942,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C225241"
+		(property "LCSC ID" ""
 			(at 63.5 120.65 0)
 			(effects
 				(font
@@ -6951,7 +6951,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "538-53014-0310 "
+		(property "Mouser PN" "538-53014-0310"
 			(at 63.5 120.65 0)
 			(effects
 				(font
@@ -7042,7 +7042,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "X2564WV-03-N0SN"
+		(property "OEM PN" "22-03-5035"
 			(at 242.57 123.19 0)
 			(effects
 				(font
@@ -7051,7 +7051,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "XKB Connectivity"
+		(property "OEM" "Molex"
 			(at 242.57 123.19 0)
 			(effects
 				(font
@@ -7060,7 +7060,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C397419"
+		(property "LCSC ID" ""
 			(at 242.57 123.19 0)
 			(effects
 				(font
@@ -7069,7 +7069,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "538-22-03-5035 "
+		(property "Mouser PN" "538-22-03-5035"
 			(at 242.57 123.19 0)
 			(effects
 				(font

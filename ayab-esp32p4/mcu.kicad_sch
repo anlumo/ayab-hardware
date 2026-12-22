@@ -3798,7 +3798,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:KEY-TH_4P-L7.5-W11.5-P4.5"
+		(property "Footprint" "Library:SW_Push_1P1T_XKB_TS-1187A"
 			(at 35.56 128.27 0)
 			(effects
 				(font
@@ -3825,7 +3825,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C2689823"
+		(property "LCSC ID" "C318884"
 			(at 35.56 128.27 0)
 			(effects
 				(font
@@ -3852,7 +3852,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "TS-1093C-A145B3-D1"
+		(property "OEM PN" "TS-1187A-B-A-B"
 			(at 35.56 128.27 0)
 			(effects
 				(font
@@ -3861,7 +3861,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "Yuandi"
+		(property "OEM" "XKB Connection"
 			(at 35.56 128.27 0)
 			(effects
 				(font
@@ -4280,11 +4280,12 @@
 		(property "Reference" "J203" (at 109.22 105.41 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "ESP32-P4-WIFI6-DB_1-20" (at 109.22 163.83 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Library:ESP32-P4-WIFI6-DB_1-20_Socket" (at 109.22 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Mouser PN" "855-M20-7822046" (at 109.22 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "https://docs.waveshare.com/ESP32-P4-WIFI6-DB" (at 109.22 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Description" "1x20 socket 2.54mm, 8.5mm high, for the Waveshare ESP32-P4-WIFI6-DB-UM module" (at 109.22 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC ID" "C2905423" (at 109.22 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "OEM PN" "KH-2.54FH-1X20P-H8.5" (at 109.22 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "OEM" "Shenzhen Kinghelm Elec" (at 109.22 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC ID" "" (at 109.22 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "OEM PN" "M20-7822046" (at 109.22 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "OEM" "Harwin" (at 109.22 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "1" (uuid "29a22a76-f7cd-40be-89ae-7cba12eb1984"))
 		(pin "2" (uuid "6b28ccce-be84-46ad-a3f4-6f0a14d4abad"))
 		(pin "3" (uuid "ec420fd7-b96c-422f-9794-fd2398652e33"))
@@ -4311,11 +4312,12 @@
 		(property "Reference" "J204" (at 139.7 105.41 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "ESP32-P4-WIFI6-DB_21-40" (at 139.7 163.83 0) (effects (font (size 1.27 1.27))))
 		(property "Footprint" "Library:ESP32-P4-WIFI6-DB_21-40_Socket" (at 139.7 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Mouser PN" "855-M20-7822046" (at 139.7 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "https://docs.waveshare.com/ESP32-P4-WIFI6-DB" (at 139.7 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Description" "1x20 socket 2.54mm, 8.5mm high, for the Waveshare ESP32-P4-WIFI6-DB-UM module" (at 139.7 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC ID" "C2905423" (at 139.7 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "OEM PN" "KH-2.54FH-1X20P-H8.5" (at 139.7 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "OEM" "Shenzhen Kinghelm Elec" (at 139.7 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC ID" "" (at 139.7 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "OEM PN" "M20-7822046" (at 139.7 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "OEM" "Harwin" (at 139.7 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(pin "21" (uuid "bb6d810b-5421-4e4c-ac4e-595a4b3ff7bf"))
 		(pin "22" (uuid "afe55212-bedd-42c2-bef8-fdd01559f4a3"))
 		(pin "23" (uuid "6ebb7491-165f-4a2d-b26a-38e78a4c04f0"))

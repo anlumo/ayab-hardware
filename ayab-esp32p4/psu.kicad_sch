@@ -5416,7 +5416,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:CP_Radial_D6.3mm_P2.50mm"
+		(property "Footprint" "Library:CP_Elec_6.3x7.7"
 			(at 175.26 60.96 0)
 			(effects
 				(font
@@ -5461,7 +5461,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C41786434"
+		(property "LCSC ID" "C2918361"
 			(at 175.26 60.96 0)
 			(effects
 				(font
@@ -5470,7 +5470,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "KM1E221M0607"
+		(property "OEM PN" "RVT1E221M0607"
 			(at 175.26 60.96 0)
 			(effects
 				(font
@@ -5488,7 +5488,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "661-EMZR250ARA221MF8 "
+		(property "Mouser PN" ""
 			(at 175.26 60.96 0)
 			(effects
 				(font
@@ -5795,7 +5795,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:CP_Radial_D6.3mm_P2.50mm"
+		(property "Footprint" "Library:CP_Elec_6.3x7.7"
 			(at 227.33 60.96 0)
 			(effects
 				(font
@@ -5840,7 +5840,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C41786434"
+		(property "LCSC ID" "C2918361"
 			(at 227.33 60.96 0)
 			(effects
 				(font
@@ -5849,7 +5849,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "KM1E221M0607"
+		(property "OEM PN" "RVT1E221M0607"
 			(at 227.33 60.96 0)
 			(effects
 				(font
@@ -5867,7 +5867,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "661-EMZR250ARA221MF8 "
+		(property "Mouser PN" ""
 			(at 227.33 60.96 0)
 			(effects
 				(font
@@ -6486,7 +6486,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:CP_Radial_D6.3mm_P2.50mm"
+		(property "Footprint" "Library:CP_Elec_6.3x7.7"
 			(at 165.1 134.62 0)
 			(effects
 				(font
@@ -6531,7 +6531,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C41786434"
+		(property "LCSC ID" "C2918361"
 			(at 165.1 134.62 0)
 			(effects
 				(font
@@ -6540,7 +6540,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "KM1E221M0607"
+		(property "OEM PN" "RVT1E221M0607"
 			(at 165.1 134.62 0)
 			(effects
 				(font
@@ -6558,7 +6558,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "661-EMZR250ARA221MF8 "
+		(property "Mouser PN" ""
 			(at 165.1 134.62 0)
 			(effects
 				(font
@@ -8823,7 +8823,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:CP_Radial_D6.3mm_P2.50mm"
+		(property "Footprint" "Library:CP_Elec_6.3x7.7"
 			(at 68.58 124.46 0)
 			(effects
 				(font
@@ -8868,7 +8868,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C41786434"
+		(property "LCSC ID" "C2918361"
 			(at 68.58 124.46 0)
 			(effects
 				(font
@@ -8877,7 +8877,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "KM1E221M0607"
+		(property "OEM PN" "RVT1E221M0607"
 			(at 68.58 124.46 0)
 			(effects
 				(font
@@ -8895,7 +8895,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "661-EMZR250ARA221MF8 "
+		(property "Mouser PN" ""
 			(at 68.58 124.46 0)
 			(effects
 				(font

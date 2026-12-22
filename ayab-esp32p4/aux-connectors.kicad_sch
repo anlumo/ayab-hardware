@@ -3337,7 +3337,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:PinHeader_1x04_P2.54mm_Horizontal"
+		(property "Footprint" "Library:PinHeader_1x04_P2.54mm_Vertical_SMD_Pin1Right"
 			(at 254 67.31 0)
 			(effects
 				(font
@@ -3364,7 +3364,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C7501292"
+		(property "LCSC ID" "C41417361"
 			(at 254 67.31 0)
 			(effects
 				(font
@@ -3391,7 +3391,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "ZX-PZ2.54-1-4PWZ"
+		(property "OEM PN" "HX PZ2.54-1x4P TP-YQ"
 			(at 254 67.31 0)
 			(effects
 				(font
@@ -3400,7 +3400,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "Megastar"
+		(property "OEM" "hanxia"
 			(at 254 67.31 0)
 			(effects
 				(font
@@ -3409,7 +3409,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "855-M20-9750446 "
+		(property "Mouser PN" ""
 			(at 254 67.31 0)
 			(effects
 				(font
