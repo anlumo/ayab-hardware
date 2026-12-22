@@ -16,7 +16,7 @@ Based on the ESP32, many new features have been implemented:\
 * Friendly design for assembly. Single-sided PCB with minimum package size of 0603 and optimized BOM.
 * OSHW certified design!
 
-The project was designed using KiCad 8. All symbols, footprints, and models are self contained to this repository so no additional files are required in order to view or modify the design.
+The project was designed using KiCad 9. All symbols, footprints, and models are self contained to this repository so no additional files are required in order to view or modify the design.
 
 ![Prototype hardware assembly](images/ayab-esp32.png)
 ![Live Render](Reference/top.png)
