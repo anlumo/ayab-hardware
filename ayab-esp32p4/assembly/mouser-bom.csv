@@ -2,11 +2,11 @@ Mouser Part Number,Manufacturer Part Number,Manufacturer,Quantity,Designator,Use
 855-M20-7822046,M20-7822046,Harwin,2,"J203,J204",sockets for the ESP32-P4 module
 538-53014-1010,53014-1010,Molex,1,J401,KH900/965/CK35
 538-53014-0810,53014-0810,Molex,1,J402,KH900/965/CK35
-798-HNC22.5P10DS55,HNC2-2.5P-10DS(55),Hirose,2,"J403,J405","KH910/950, end of life; the gold-plated (02) version fits too"
-798-HNC2-2.5P-8DS55,HNC2-2.5P-8DS(55),Hirose,1,J404,"KH910/950, end of life; the gold-plated (02) version fits too"
+798-HNC22.5P10DS55,HNC2-2.5P-10DS(55),Hirose,2,"J403,J405","KH910/950, discontinued; the gold-plated (02) version fits too, see the README for a replacement"
+798-HNC2-2.5P-8DS55,HNC2-2.5P-8DS(55),Hirose,1,J404,"KH910/950, discontinued; the gold-plated (02) version fits too, see the README for a replacement"
 538-22-03-5105,22-03-5105,Molex,1,J406,KH930/940
 538-22-03-5085,22-03-5085,Molex,1,J407,KH930/940
-798-HNC2-2.5P-3DS55,HNC2-2.5P-3DS(55),Hirose,1,J408,"KH910/950, end of life; the gold-plated (02) version fits too"
+798-HNC2-2.5P-3DS02,HNC2-2.5P-3DS(02),Hirose,1,J408,KH910/950
 538-22-03-5035,22-03-5035,Molex,2,"J409,J414",KH930/940
 538-22-03-5055,22-03-5055,Molex,1,J410,KH930/940
 538-53014-0310,53014-0310,Molex,2,"J411,J412",KH900/965/CK35

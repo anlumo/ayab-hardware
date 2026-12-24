@@ -18,7 +18,7 @@ The USB-C connector of the module points to the right. The first tall part in li
 All SMD parts are placed by JLCPCB, all through-hole parts are soldered by hand.
 
 - `assembly/jlcpcb-bom.csv`: SMD parts, all from the JLCPCB in-stock library
-- `assembly/mouser-bom.csv`: connectors and module sockets. Only the connector set of your machine is needed. The Hirose HNC2 connectors (J403, J404, J405, J408) are for KH910/950 only and are being discontinued by the manufacturer.
+- `assembly/mouser-bom.csv`: connectors and module sockets. Only the connector set of your machine is needed. The Hirose HNC2 connectors (J403, J404, J405, J408) are for KH910/950 only. The 8-pin and 10-pin ones are discontinued, see [KH910](#kh910) for a replacement.
 
 J602 and J604 (power connectors of the machine) are in neither list, the project has no part number for them. They are not needed if the board is powered through J601.
 
@@ -30,14 +30,17 @@ Through-hole parts to solder, all other connectors stay empty:
 
 | Part | Quantity | For |
 | --- | --- | --- |
-| Harwin M20-7822046 | 2 | J203, J204 (module) |
-| Straight pin header strip, 2.54 mm, 40 pins, 0.64 mm square pins | 1 | cut into 5+5 pins for J403, 5+5 for J405, 4+4 for J404 and 3 for J408 |
+| Harwin M20-7822046 (Mouser 855-M20-7822046) | 2 | J203, J204 (module) |
+| Hirose HNC2-2.5P-3DS(02) (Mouser 798-HNC2-2.5P-3DS02) | 1 | J408 |
+| Harwin M20-9994046 (Mouser 855-M20-9994046) or another straight 2.54 mm pin header strip with 40 pins, 0.64 mm square | 1 | cut into 5+5 pins for J403, 5+5 for J405 and 4+4 for J404 |
 
-The holes and the plugs of the machine have a pitch of 2.50 mm. A 10-pin strip with 2.54 mm is 0.36 mm too long, and its end pins do not quite fit into the 1.1 mm holes. With two 5-pin strips, no pin is more than 0.08 mm off. File about 0.1 mm off the two ends that touch each other. Try the strips in the plugs of the machine before soldering.
+The holes and the plugs of the machine have a pitch of 2.50 mm. A 10-pin strip with 2.54 mm is 0.36 mm too long, and its end pins do not quite fit into the 1.1 mm holes. With two 5-pin strips, no pin is more than 0.08 mm off. File about 0.1 mm off the two ends that touch each other. Only 28 of the 40 pins are needed, so it is easiest to cut through a pin position and file the end back. Try the strips in the plugs of the machine before soldering.
 
-Kits for the AYAB Shield, which has the same pitch, come with 2.54 mm pin headers for this machine, too. The Hirose HNC2 connectors in `assembly/mouser-bom.csv` have the right pitch and only fit one way round, but are hard to get.
+Kits for the AYAB Shield, which has the same pitch, come with 2.54 mm pin headers for this machine, too.
 
-Pin headers do not prevent plugging in a cable the wrong way round. Check the wire colors, they are from the [AYAB manual](https://manual.ayab-knitting.com/1.0/development/connectors/). Pin 1 has the square pad.
+Hirose HNC2-2.5P-10DS (J403, J405) and HNC2-2.5P-8DS (J404) are the better choice if you can get them, in the version (02) or (55). They have the right pitch, lock, and only fit one way round. Mouser did not have them in December 2026. Brokers like ovaga.com list them, but have them confirm the stock and the total price before paying. Do not buy the versions with DSL (angled pins) or 2.5S (cable side).
+
+Pin headers do not prevent plugging in a cable the wrong way round. S2 and S5 both have 10 pins, so they can be swapped with either type of connector. J403 carries 12V, so a wrong cable there could damage the sensors of the machine. Label S2, S3 and S5 and their pin 1 before unplugging them from the old controller. Check the wire colors, they are from the [AYAB manual](https://manual.ayab-knitting.com/1.0/development/connectors/). Pin 1 has the square pad.
 
 | Machine cable | Board | Right way round |
 | --- | --- | --- |
