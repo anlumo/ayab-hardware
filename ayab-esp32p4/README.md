@@ -22,6 +22,24 @@ All SMD parts are placed by JLCPCB, all through-hole parts are soldered by hand.
 
 J602 and J604 (power connectors of the machine) are in neither list, the project has no part number for them.
 
+## Ordering at JLCPCB
+
+Upload these files from `assembly/`:
+
+- `jlcpcb-gerbers.zip`: Gerber and drill files (not in git, has to be exported from the board)
+- `jlcpcb-bom.csv`: parts list
+- `jlcpcb-cpl.csv`: placement file, with the rotations adjusted for JLCPCB
+
+Settings: 4 layers, 1.6 mm, assembly on the top side, "Confirm Parts Placement" switched on.
+
+Compare the placement preview with `placement-check.png`. A part that is turned by 180 degrees still fits on its pads, so look at these first:
+
+- C606, C607, C609, C612: the + side. A capacitor with the wrong polarity can burst.
+- Q603: pin 1. There are two orientations in JLCPCB's library for this package.
+- D601 and the other diodes and LEDs: + terminal or cathode
+- J803: the opening has to face the edge of the board
+- J701, J702, J806, L601: the pins have to be on the pads
+
 ## Differences from AYAB-ESP32 rev C
 
 - Module instead of the ESP32-S3. The USB port, the 3.3V regulator, the reset and boot buttons, the UART, SPI and spare pin headers are gone, the module brings its own or does not need them.

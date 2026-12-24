@@ -5461,7 +5461,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C2918361"
+		(property "LCSC ID" "C696188"
 			(at 175.26 60.96 0)
 			(effects
 				(font
@@ -5479,7 +5479,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "ROQANG"
+		(property "OEM" "Honor Elec"
 			(at 175.26 60.96 0)
 			(effects
 				(font
@@ -5840,7 +5840,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C2918361"
+		(property "LCSC ID" "C696188"
 			(at 227.33 60.96 0)
 			(effects
 				(font
@@ -5858,7 +5858,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "ROQANG"
+		(property "OEM" "Honor Elec"
 			(at 227.33 60.96 0)
 			(effects
 				(font
@@ -6531,7 +6531,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C2918361"
+		(property "LCSC ID" "C696188"
 			(at 165.1 134.62 0)
 			(effects
 				(font
@@ -6549,7 +6549,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "ROQANG"
+		(property "OEM" "Honor Elec"
 			(at 165.1 134.62 0)
 			(effects
 				(font
@@ -8868,7 +8868,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C2918361"
+		(property "LCSC ID" "C696188"
 			(at 68.58 124.46 0)
 			(effects
 				(font
@@ -8886,7 +8886,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM" "ROQANG"
+		(property "OEM" "Honor Elec"
 			(at 68.58 124.46 0)
 			(effects
 				(font
