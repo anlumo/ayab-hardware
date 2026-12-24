@@ -10,6 +10,7 @@ Controller board for Brother knitting machines, built around a [Waveshare ESP32-
 | --- | --- |
 | ESP32-P4-WIFI6-DB-**UM** (SKU 35806) | "U": socket for an external antenna, "M": pins already soldered |
 | Waveshare 8.8-DSI-TOUCH-A | optional display |
+| USB-C charger with USB PD, 9V 3A (30W or more), and a USB-C cable | power supply, see [Power](#power) |
 
 The USB-C connector of the module points to the right. The first tall part in line with it, the coil L601 (8 mm high), is 32 mm away. The capacitors in between are at most 8.1 mm high, below the plug. Use only a "U" version: there is ground copper under the radio end, so a module with a PCB antenna would have poor reception. Display, touch, USB and antenna connect to the module, not to this board.
 
@@ -20,7 +21,18 @@ All SMD parts are placed by JLCPCB, all through-hole parts are soldered by hand.
 - `assembly/jlcpcb-bom.csv`: SMD parts, all from the JLCPCB in-stock library
 - `assembly/mouser-bom.csv`: connectors and module sockets. Only the connector set of your machine is needed. The Hirose HNC2 connectors (J403, J404, J405, J408) are for KH910/950 only. The 8-pin and 10-pin ones are discontinued, see [KH910](#kh910) for a replacement.
 
-J602 and J604 (power connectors of the machine) are in neither list, the project has no part number for them. They are not needed if the board is powered through J601.
+J602 and J604 (power connectors of the machine) are in neither list, the project has no part number for them. They are not needed if the board is powered through J601 or J605.
+
+## Power
+
+J601 is a USB-C socket for power only, it has no data connection to the module. The computer connects to the USB-C socket of the module.
+
+- The controller U602 (CH224A) asks the charger for 9V. Nearly every USB PD charger above 15W has that. To ask for 12V instead, cut the solder jumper JP601. Many chargers do not have 12V.
+- Q601 connects the board only after the charger has agreed, and charges the capacitors slowly.
+- J605 is a two-pin header behind the switch, marked + and -. With a USB-C charger it shows its voltage minus the drop of the diode D601, about 8.6V of 9V. If USB-C does not work, solder a cable to it and supply 9V to 12V DC. It is protected against reversed polarity, and D601 keeps this voltage away from the USB-C socket. Do not use both at the same time.
+- The voltage of the solenoids ("12V" on the board and in the schematic) is about 8.5V with a 9V charger. The AYAB Interface also runs these machines from 9V.
+
+Not documented for the CH224A, so to be measured: what it does when the charger does not have the requested voltage.
 
 ## KH910
 
@@ -34,7 +46,7 @@ Through-hole parts to solder, all other connectors stay empty:
 | Hirose HNC2-2.5P-3DS(02) (Mouser 798-HNC2-2.5P-3DS02) | 1 | J408 |
 | Harwin M20-9994046 (Mouser 855-M20-9994046) or another straight 2.54 mm pin header strip with 40 pins, 0.64 mm square | 1 | cut into 5+5 pins for J403, 5+5 for J405 and 4+4 for J404 |
 
-The holes and the plugs of the machine have a pitch of 2.50 mm. A 10-pin strip with 2.54 mm is 0.36 mm too long, and its end pins do not quite fit into the 1.1 mm holes. With two 5-pin strips, no pin is more than 0.08 mm off. File about 0.1 mm off the two ends that touch each other. Only 28 of the 40 pins are needed, so it is easiest to cut through a pin position and file the end back. Try the strips in the plugs of the machine before soldering.
+The holes and the plugs of the machine have a pitch of 2.50 mm. A 10-pin strip with 2.54 mm is 0.36 mm too long, and its end pins do not quite fit into the 1.1 mm holes. With two 5-pin strips, no pin is more than 0.08 mm off. File about 0.1 mm off the two ends that touch each other. Only 28 of the 40 pins are needed (30 with J605), so it is easiest to cut through a pin position and file the end back. Try the strips in the plugs of the machine before soldering.
 
 Kits for the AYAB Shield, which has the same pitch, come with 2.54 mm pin headers for this machine, too.
 
@@ -49,7 +61,7 @@ Pin headers do not prevent plugging in a cable the wrong way round. S2 and S5 bo
 | S5 | J405 | white wire at pin 1 |
 | S7 | J408 | white wire at pin 1, red wire at pin 3 |
 
-Power: 12V DC with at least 2A at J601, 5.5 x 2.1 mm plug, any polarity. Leave the power cable S1 of the machine disconnected, and do not connect the machine to mains. S1 has its own 5V supply, which would be connected directly to the one of this board.
+Power: USB-C charger at J601, see [Power](#power). Leave the power cable S1 of the machine disconnected, and do not connect the machine to mains. S1 has its own 5V supply, which would be connected directly to the one of this board.
 
 The module is about 17 mm high above the board (estimated from drawings). Check that it fits under the cover, with the USB cable.
 
@@ -67,7 +79,9 @@ Compare the placement preview with `placement-check.png`. A part that is turned 
 
 - C606, C607, C609, C612: the + side. A capacitor with the wrong polarity can burst.
 - Q603: pin 1. There are two orientations in JLCPCB's library for this package.
-- D601 and the other diodes and LEDs: + terminal or cathode
+- Diodes and LEDs: cathode
+- U602: pin 1
+- J601: the opening has to face the edge of the board
 - J803: the opening has to face the edge of the board
 - J701, J702, J806, L601: the pins have to be on the pads
 
@@ -78,6 +92,7 @@ Compare the placement preview with `placement-check.png`. A part that is turned 
 - Rectangular outline: the antenna notch of the ESP32-S3 is gone.
 - 5V supply set to 5.08V (R608 4k7, R606 1k5), because the display needs 4.75V to 5.30V. An ideal diode (Q602, Q603) replaces the Schottky diode, so the drop is much smaller. It keeps the USB power of the module out of the 12V supply.
 - Wider 12V track to the 5V regulator (was 0.25 mm).
+- USB-C with USB PD instead of the barrel jack and the bridge rectifier, with a spare two-pin input.
 - SMD instead of through-hole: the 220uF capacitors, the headers J701, J702 and J806 (now vertical) and the user button (now pressed from above). J702 sits next to the user button.
 - Filter capacitors C705 and C706 of the analog sensors sit next to the module.
 
@@ -102,5 +117,5 @@ Not used on purpose: GPIO7/8 (I2C bus of the display, touch and audio), GPIO24/2
 
 - Current of module and display together at 5V, and the 5V rail under that load (XL1509: 2A).
 - Pin order of J411-J413 and J602 on a real machine.
-- Solenoid current against the input rectifier.
+- USB-C input with the real charger: voltage at J605 before connecting the machine, temperature of D601, Q601 and Q604 under load, and solenoids at 9V.
 - Fit of the module on its sockets, with a USB cable plugged in.
