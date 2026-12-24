@@ -2,7 +2,7 @@
 
 Controller board for Brother knitting machines, built around a [Waveshare ESP32-P4-WIFI6-DB](https://docs.waveshare.com/ESP32-P4-WIFI6-DB) module on sockets. It is derived from [AYAB-ESP32](../ayab-esp32) rev C and has the same size, mounting holes and machine connectors.
 
-**Status: P4 rev A, not built or tested yet. There is no firmware for it yet.**
+**Status: P4 rev A, not built or tested yet.** The firmware is in the branch [ayab-esp32p4](https://github.com/anlumo/ayab-firmware/tree/ayab-esp32p4) of a fork of ayab-firmware, not tested on hardware yet either.
 
 ## What to buy
 
@@ -20,7 +20,35 @@ All SMD parts are placed by JLCPCB, all through-hole parts are soldered by hand.
 - `assembly/jlcpcb-bom.csv`: SMD parts, all from the JLCPCB in-stock library
 - `assembly/mouser-bom.csv`: connectors and module sockets. Only the connector set of your machine is needed. The Hirose HNC2 connectors (J403, J404, J405, J408) are for KH910/950 only and are being discontinued by the manufacturer.
 
-J602 and J604 (power connectors of the machine) are in neither list, the project has no part number for them.
+J602 and J604 (power connectors of the machine) are in neither list, the project has no part number for them. They are not needed if the board is powered through J601.
+
+## KH910
+
+Not tried on a machine yet. The machine signals are on the same connector pins as on the AYAB Interface.
+
+Through-hole parts to solder, all other connectors stay empty:
+
+| Part | Quantity | For |
+| --- | --- | --- |
+| Harwin M20-7822046 | 2 | J203, J204 (module) |
+| Straight pin header strip, 2.54 mm, 40 pins, 0.64 mm square pins | 1 | cut into 5+5 pins for J403, 5+5 for J405, 4+4 for J404 and 3 for J408 |
+
+The holes and the plugs of the machine have a pitch of 2.50 mm. A 10-pin strip with 2.54 mm is 0.36 mm too long, and its end pins do not quite fit into the 1.1 mm holes. With two 5-pin strips, no pin is more than 0.08 mm off. File about 0.1 mm off the two ends that touch each other. Try the strips in the plugs of the machine before soldering.
+
+Kits for the AYAB Shield, which has the same pitch, come with 2.54 mm pin headers for this machine, too. The Hirose HNC2 connectors in `assembly/mouser-bom.csv` have the right pitch and only fit one way round, but are hard to get.
+
+Pin headers do not prevent plugging in a cable the wrong way round. Check the wire colors, they are from the [AYAB manual](https://manual.ayab-knitting.com/1.0/development/connectors/). Pin 1 has the square pad.
+
+| Machine cable | Board | Right way round |
+| --- | --- | --- |
+| S2 | J403 | green and blue wires at pins 10 and 9 |
+| S3 | J404 | label facing the same way as on S2 |
+| S5 | J405 | white wire at pin 1 |
+| S7 | J408 | white wire at pin 1, red wire at pin 3 |
+
+Power: 12V DC with at least 2A at J601, 5.5 x 2.1 mm plug, any polarity. Leave the power cable S1 of the machine disconnected, and do not connect the machine to mains. S1 has its own 5V supply, which would be connected directly to the one of this board.
+
+The module is about 17 mm high above the board (estimated from drawings). Check that it fits under the cover, with the USB cable.
 
 ## Ordering at JLCPCB
 
