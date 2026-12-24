@@ -52916,6 +52916,30 @@
 			)
 		)
 	)
+	(gr_text "ESP32-P4 version of AYAB-ESP32"
+		(at 149.6 147.4 0)
+		(layer "F.SilkS")
+		(uuid "81270522-ff47-4192-a9d5-32535df14a92")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "github.com/anlumo/ayab-hardware"
+		(at 149.6 149.3 0)
+		(layer "F.SilkS")
+		(uuid "d461f6c8-111b-4e2d-a552-2691340aece6")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+			(justify left)
+		)
+	)
 	(gr_text "R"
 		(at 210.2 157.6 0)
 		(layer "F.SilkS" knockout)
