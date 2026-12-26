@@ -31,7 +31,7 @@ J601 is a USB-C socket for power only, it has no data connection to the module. 
 
 - The controller U602 (CH224A) asks the charger for 9V. Nearly every USB PD charger above 15W has that. To ask for 12V instead, cut the solder jumper JP601. Many chargers do not have 12V.
 - Q601 connects the board only after the charger has agreed, and charges the capacitors slowly.
-- J605 is a two-pin header behind the switch, marked + and -. With a USB-C charger it shows its voltage minus the drop of the diode D601, about 8.6V of 9V. If USB-C does not work, solder a cable to it and supply 9V to 12V DC. It is protected against reversed polarity, and D601 keeps this voltage away from the USB-C socket. Do not use both at the same time.
+- J605 is a two-pin header behind the switch, marked + and -. With a USB-C charger it shows its voltage minus the drop of the diode D601, about 8.6V of 9V. If USB-C does not work, solder a cable to it and supply 9V to 12V DC. It is protected against reversed polarity, and D601 keeps this voltage away from the USB-C socket. Do not use both at the same time. More than 17.6V can destroy the board, see [Input voltage](../docs/circuit.md#input-voltage).
 - The voltage of the solenoids ("12V" on the board and in the schematic) is about 8.5V with a 9V charger. The AYAB Interface also runs these machines from 9V.
 
 Not documented for the CH224A, so to be measured: what it does when the charger does not have the requested voltage.

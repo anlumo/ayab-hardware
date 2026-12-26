@@ -38,6 +38,21 @@ module           -> I2C -> expander U301 -> drivers U302 to U304 -> solenoids
 - **USB cable of the module and power supply at the same time:** allowed according to the schematics. The module has an ideal diode at its USB socket as well, so neither side should feed the other one. Not measured yet.
 - **Only the USB cable of the module:** the module and the sensors work, the solenoids do not.
 
+### Input voltage
+
+**Use 9 to 12 V DC at J605.** The electronics of the board should work with about 7 to 15 V. This was calculated from the datasheets and not measured.
+
+| Limit | Voltage at J605 | Reason |
+| --- | --- | --- |
+| Minimum | about 7 V | U601 loses up to 1.4 V at 2 A, so it needs about 6.5 V for its 5.08 V, plus some margin. |
+| Practical maximum | about 15 V | Leaves some margin to the next limit. |
+| Absolute maximum | 17.6 V | The gate of Q604 can take 12 V. R605 and R607 give it 100 / 147 = 68 % of the input voltage. |
+
+- **Do not connect a 19 V laptop supply or a 24 V supply.** It can destroy Q604.
+- The other parts can take more: capacitors 25 V, U601 40 V, solenoid drivers 50 V.
+- **The solenoids of the machine get the input voltage directly, and their rating is not known.** Above 12 V they get hotter: 15 V means 56 % more power than 12 V. Below 9 V they may be too weak to select needles reliably.
+- J601 (USB-C) only asks for 9 V, or for 12 V if JP601 is cut. Other voltages cannot be set.
+
 ## Machine connectors
 
 The print on the board uses three groups. Only the connectors of one group are needed.
@@ -167,7 +182,7 @@ Seen from above, with the print on the board upright:
 | J702 `5V` | 1 encoder A, 2 encoder B, 3 belt phase, 4 left sensor, 5 right sensor, 6 KH910 knit, 7 KH910 lace, 8 free channel. Signals as they come from the machine. |
 | J803 user I2C (JST SH, 1 mm) | 1 SCL, 2 SDA, 3 supply, 4 ground |
 | J806 `MCP-I2C` | 1 SCL, 2 SDA, 3 supply, 4 ground. This is the bus of the solenoid expander. |
-| J605 | + and -, 9 to 12 V |
+| J605 | + and -, 9 to 12 V, see [Input voltage](#input-voltage) |
 
 | Jumper | As delivered | Changed |
 | --- | --- | --- |
