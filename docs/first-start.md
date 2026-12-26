@@ -56,7 +56,8 @@ Nothing is connected, and the module is not in its sockets.
    | J410 pin 1 | nearly the same as TP602, **between 4.75 and 5.30 V** |
    | J806 pin 3 | no 3.3 V, because this supply comes from the module |
 
-4. Nothing may get hot.
+4. If J205 is soldered, measure it as well: VIN (pin 1) like TP601, 5 V (pin 4) like J410 pin 1, and nothing at the GPIO pins 7 to 15.
+5. Nothing may get hot.
 
 No voltage at J605: the charger does not offer 9 V, or did not agree. Try another charger with USB PD. J605 can also be used as the input, see [Power](../ayab-esp32p4/README.md#power).
 

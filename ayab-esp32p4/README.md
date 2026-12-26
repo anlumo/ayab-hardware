@@ -47,6 +47,7 @@ Through-hole parts to solder, all other connectors stay empty:
 | Harwin M20-7822046 (Mouser 855-M20-7822046) | 2 | J203, J204 (module) |
 | Hirose HNC2-2.5P-3DS(02) (Mouser 798-HNC2-2.5P-3DS02) | 1 | J408 |
 | Harwin M20-9994046 (Mouser 855-M20-9994046) or another straight 2.54 mm pin header strip with 40 pins, 0.64 mm square | 1 | cut into 5+5 pins for J403, 5+5 for J405 and 4+4 for J404 |
+| Harwin M20-9980846 (Mouser 855-M20-9980846) or another straight 2x8 pin header, 2.54 mm | 1 | J205, optional, for [expansions](../docs/circuit.md#expansion-header-j205) |
 
 The holes and the plugs of the machine have a pitch of 2.50 mm. A 10-pin strip with 2.54 mm is 0.36 mm too long, and its end pins do not quite fit into the 1.1 mm holes. With two 5-pin strips, no pin is more than 0.08 mm off. File about 0.1 mm off the two ends that touch each other. Only 28 of the 40 pins are needed (30 with J605), so it is easiest to cut through a pin position and file the end back. Try the strips in the plugs of the machine before soldering.
 
@@ -97,6 +98,7 @@ Compare the placement preview with `placement-check.png`. A part that is turned 
 - USB-C with USB PD instead of the barrel jack and the bridge rectifier, with a spare two-pin input.
 - SMD instead of through-hole: the 220uF capacitors, the headers J701, J702 and J806 (now vertical) and the user button (now pressed from above). J702 sits next to the user button.
 - Filter capacitors C705 and C706 of the analog sensors sit next to the module.
+- Expansion header J205 with all free GPIOs, VIN, 5V, 3.3V and ground.
 
 ## Pin map
 
@@ -112,8 +114,9 @@ Compare the placement preview with `placement-check.png`. A part that is turned 
 | Buzzer | 26 | |
 | LED red / green / yellow | 31 / 30 / 29 | active low |
 | User button | 28 | active low |
+| Expansion header J205 | 24, 25, 46 to 52 | not used by the firmware, see [pins and limits](../docs/circuit.md#expansion-header-j205) |
 
-Not used on purpose: GPIO7/8 (I2C bus of the display, touch and audio), GPIO24/25 (USB debug port), GPIO46-48 (IO bank on a programmable supply).
+Not used on purpose: GPIO7/8 (I2C bus of the display, touch and audio).
 
 ## Check before ordering
 

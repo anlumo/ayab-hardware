@@ -136,6 +136,29 @@ The level shifter U701 (SN74LVC4245) converts the 5 V signals of the machine to 
 
 The module gets 0.6 x the sensor voltage. With nothing connected, that is 5.08 V x 15 / (47 + 10 + 15) = 1.06 V. The firmware shows this as about 360 on its scale from 0 to 1023. A carriage is in front of the sensor below 200 or above 600.
 
+## Expansion header J205
+
+For sensors and actuators that are added later. It has all GPIOs of the module that nothing else uses. The header is optional and soldered by hand. **The firmware does not use it yet.**
+
+Seen from above, with the print on the board upright:
+
+| Row | | | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Top | 2: ground | 4: 5 V | 6: ground | 8: GPIO25 | 10: GPIO47 | 12: GPIO49 | 14: GPIO51 | 16: ground |
+| Bottom | 1: VIN | 3: ground | 5: 3.3 V | 7: GPIO24 | 9: GPIO46 | 11: GPIO48 | 13: GPIO50 | 15: GPIO52 |
+
+| Pins | Note |
+| --- | --- |
+| all GPIOs | 3.3 V only. They go directly to the chip, without any protection. |
+| GPIO49 to 52 | digital or analog (ADC2) |
+| GPIO46 to 48 | get their supply from the internal regulator LDO 4 of the chip, together with the SD card. The firmware has to switch it on before these pins work. |
+| GPIO24, 25 | also the USB debug port of the chip |
+| VIN | the net +12V: about 8.6 V with a 9 V charger. **Never connect it to a GPIO.** |
+| 5 V, 3.3 V | shared with the module and the display. How much current is left was not measured, so use them for small loads only. |
+
+- Motors, relays and other large loads need their own driver, and a diode if they have a coil. A GPIO cannot supply them.
+- For I2C parts, J803 is easier. It has GPIO4 and GPIO5.
+
 ## Headers, jumpers and test points
 
 | Header | Pins |
@@ -168,7 +191,8 @@ To change J802 or J804, cut the connection between the closed pads first, then c
 | --- | --- |
 | D602 | on when the +12V supply is there |
 | D603 | on when the 5 V supply is there, also with only the USB cable of the module |
-| D201 yellow, D202 green, D203 red | controlled by the firmware, on when the GPIO is low |
+| D201 yellow, D202 green | controlled by the firmware, on when the GPIO is low |
+| D203 red | connected in the same way, but not used by the firmware |
 | SW201 | user button, not used by the firmware |
 | BUZZER201 | controlled by the firmware through Q201 |
 
