@@ -4,6 +4,8 @@ Controller board for Brother knitting machines, built around a [Waveshare ESP32-
 
 **Status: P4 rev A, not built or tested yet.** The firmware is in the branch [ayab-esp32p4](https://github.com/anlumo/ayab-firmware/tree/ayab-esp32p4) of a fork of ayab-firmware, not tested on hardware yet either.
 
+More documents: [circuit and connector pins](../docs/circuit.md), [first start of a new board](../docs/first-start.md), [production files](../docs/production-files.md).
+
 ## What to buy
 
 | Part | Note |

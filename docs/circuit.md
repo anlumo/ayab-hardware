@@ -1,0 +1,177 @@
+# Circuit of the AYAB-ESP32-P4 board
+
+Describes P4 rev A. The pin tables come from the netlist of the schematic. GPIO numbers are in the [pin map](../ayab-esp32p4/README.md#pin-map) of the board README.
+
+![Board from above](board.png)
+
+The board is 279.5 x 48.3 mm, 1.6 mm thick, and has 4 copper layers. All parts are on the top side.
+
+## Overview
+
+```text
+USB-C charger -> U602 asks for 9 V -> Q601 switch -> "12V" -> solenoids
+                                                       |
+                                                       +-> U601 converter -> 5 V -> sensors, module
+                                                                                      |
+                                                                    3.3 V <-----------+
+
+machine sensors  -> level shifter U701 or voltage divider -> module
+module           -> I2C -> expander U301 -> drivers U302 to U304 -> solenoids
+```
+
+## Power
+
+| Part | Job |
+| --- | --- |
+| J601 | USB-C socket, only for power |
+| U602 (CH224A) | asks the charger for 9 V, or 12 V if JP601 is cut |
+| D601 | keeps a voltage at J605 away from the USB-C socket |
+| Q601 | connects the board after the charger has agreed. R602 and C613 make it switch on slowly. |
+| J605 | two-pin input for 9 to 12 V, if USB-C does not work |
+| Q604 | protects against reversed polarity |
+| U601 (XL1509-ADJ) | makes 5.08 V: 1.23 V x (1 + R608 / R606) = 1.23 V x (1 + 4.7 / 1.5) |
+| Q602, Q603 | ideal diode: lets current flow from the converter to the 5 V supply, but not back |
+
+- The net **+12V** is the solenoid supply. With a 9 V charger it has only about 8.6 V.
+- **5 V** supplies the module (pin 39) and the sensors of the machine.
+- **3.3 V** comes from the module (pin 36). Without the module, there is no 3.3 V.
+- **USB cable of the module and power supply at the same time:** allowed according to the schematics. The module has an ideal diode at its USB socket as well, so neither side should feed the other one. Not measured yet.
+- **Only the USB cable of the module:** the module and the sensors work, the solenoids do not.
+
+## Machine connectors
+
+The print on the board uses three groups. Only the connectors of one group are needed.
+
+| Group | Machines | Solenoids | Encoders | Left sensor | Right sensor |
+| --- | --- | --- | --- | --- | --- |
+| A | KH910, KH950 | J403, J404 | J405 | J408 | in J405 |
+| B | KH930, KH940 | J406, J407 | J410 | J414 | J409 |
+| C | KH900, KH965, KH270 | J401, J402 | J413 | J411 | J412 |
+
+In the schematic, group C also has the name CK35. The firmware has no setting for a CK35.
+
+### Solenoids
+
+The numbers are the same as in the hardware test of the firmware, 0 to 15. The pins have the same order in all three groups.
+
+| Pin | J401, J403, J406 | J402, J404, J407 |
+| --- | --- | --- |
+| 1 | solenoid 7 | solenoid 15 |
+| 2 | solenoid 6 | solenoid 14 |
+| 3 | solenoid 5 | solenoid 13 |
+| 4 | solenoid 4 | solenoid 12 |
+| 5 | solenoid 3 | solenoid 11 |
+| 6 | solenoid 2 | solenoid 10 |
+| 7 | solenoid 1 | solenoid 9 |
+| 8 | solenoid 0 | solenoid 8 |
+| 9 | +12V | - |
+| 10 | +12V | - |
+
+### Encoders
+
+| Signal | J405 (A) | J410 (B) | J413 (C) |
+| --- | --- | --- | --- |
+| 5 V | 1 | 1 | 5 |
+| Ground | 2 | 2 | 4 |
+| Encoder A (`ENC_V1`) | 4 | 4 | 2 |
+| Encoder B (`ENC_V2`) | 5 | 3 | 3 |
+| Belt phase | 6 | 5 | 1 |
+| KH910 lace signal, right (`EOL_R_S`) | 7 | - | - |
+| KH910 knit signal, right (`EOL_R_N`) | 8 | - | - |
+
+J405 pin 3 is not connected. Pins 9 and 10 only go to the test points TP401 and TP402.
+
+### Sensors at the ends of the needle bed
+
+| Signal | J408 (A, left) | J414 (B, left) | J409 (B, right) | J411 (C, left) | J412 (C, right) |
+| --- | --- | --- | --- | --- | --- |
+| 5 V | 1 | 1 | 1 | 3 | 3 |
+| Ground | 2 | 2 | 2 | 2 | 2 |
+| Signal | 3 | 3 | 3 | 1 | 1 |
+
+### Power connectors of the machine
+
+J602 and J604 are not fitted, see the [board README](../ayab-esp32p4/README.md#parts-lists).
+
+| Signal | J602 | J604 |
+| --- | --- | --- |
+| +12V | 2 | 1 |
+| Ground | 3, 4 | 2, 3 |
+| 5 V | 5 | 4 |
+
+**5 V of these connectors goes directly to the 5 V supply of the board.** Do not connect a power supply there while the board has another one.
+
+## Signals
+
+### Solenoid outputs
+
+The module writes 16 bits to the expander U301 (MCP23017, I2C address 0x20, 400 kHz). Its outputs switch the drivers U302 to U304 (ULN2003A).
+
+- A driver connects its solenoid to ground. The other end of the solenoid is at +12V.
+- The drivers contain the diodes that absorb the voltage peak when a solenoid is switched off.
+- Solenoids 0 to 7 are at the expander pins GPB7 to GPB0, in reversed order. Solenoids 8 to 15 are at GPA0 to GPA7. The firmware takes care of this.
+- The expander keeps its state if only the processor restarts. The firmware switches all solenoids off when it starts.
+
+### Digital inputs
+
+The level shifter U701 (SN74LVC4245) converts the 5 V signals of the machine to 3.3 V: both encoders, belt phase, and the two right signals of the KH910.
+
+- The KH910 signals have pull-up resistors to 5 V (R712, R714). With nothing connected, both are high.
+- **The encoder signals have no resistors.** There are places for them (R701 to R706), but they stay empty. With nothing connected, these three signals are undefined and can change by themselves.
+- One channel is free. It goes from J702 pin 8 to J701 pin 8.
+
+### Analog sensors
+
+```text
+5 V --- 47k ---+--- sensor signal
+               |
+              10k
+               |
+               +--- 10 nF to ground, module
+               |
+              15k
+               |
+             ground
+```
+
+The module gets 0.6 x the sensor voltage. With nothing connected, that is 5.08 V x 15 / (47 + 10 + 15) = 1.06 V. The firmware shows this as about 360 on its scale from 0 to 1023. A carriage is in front of the sensor below 200 or above 600.
+
+## Headers, jumpers and test points
+
+| Header | Pins |
+| --- | --- |
+| J701 `3v3` | 1 encoder A, 2 encoder B, 3 belt phase, 4 left sensor, 5 right sensor, 6 KH910 knit, 7 KH910 lace, 8 free channel. Signals as the module gets them, at most 3.3 V. |
+| J702 `5V` | 1 encoder A, 2 encoder B, 3 belt phase, 4 left sensor, 5 right sensor, 6 KH910 knit, 7 KH910 lace, 8 free channel. Signals as they come from the machine. |
+| J803 user I2C (JST SH, 1 mm) | 1 SCL, 2 SDA, 3 supply, 4 ground |
+| J806 `MCP-I2C` | 1 SCL, 2 SDA, 3 supply, 4 ground. This is the bus of the solenoid expander. |
+| J605 | + and -, 9 to 12 V |
+
+| Jumper | As delivered | Changed |
+| --- | --- | --- |
+| JP601 | closed: 9 V from the charger | cut: 12 V |
+| J802 | 3.3 V for J803 | 5 V |
+| J804 | 3.3 V for J806 | 5 V |
+
+To change J802 or J804, cut the connection between the closed pads first, then connect the other two. If both are closed, 3.3 V and 5 V are connected to each other.
+
+| Test point | Signal |
+| --- | --- |
+| TP601 | +12V |
+| TP602 | 5 V directly after the converter, before the ideal diode |
+| TP701, TP702 | left and right sensor, before the divider |
+| TP301, TP302 | interrupt outputs of the expander, not used |
+| TP401, TP402 | J405 pins 9 and 10 |
+
+## Lights, button, buzzer
+
+| Part | Use |
+| --- | --- |
+| D602 | on when the +12V supply is there |
+| D603 | on when the 5 V supply is there, also with only the USB cable of the module |
+| D201 yellow, D202 green, D203 red | controlled by the firmware, on when the GPIO is low |
+| SW201 | user button, not used by the firmware |
+| BUZZER201 | controlled by the firmware through Q201 |
+
+## Parts that are not fitted
+
+R701 to R706, R711 and R713 are in the schematic, but stay empty on the board. They are places for pull-up and pull-down resistors, in case a machine needs them.
