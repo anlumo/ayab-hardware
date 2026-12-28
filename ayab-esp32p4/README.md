@@ -53,7 +53,7 @@ The holes and the plugs of the machine have a pitch of 2.50 mm. A 10-pin strip w
 
 Kits for the AYAB Shield, which has the same pitch, come with 2.54 mm pin headers for this machine, too.
 
-Hirose HNC2-2.5P-10DS (J403, J405) and HNC2-2.5P-8DS (J404) are the better choice if you can get them, in the version (02) or (55). They have the right pitch, lock, and only fit one way round. Mouser did not have them in December 2026. Brokers like ovaga.com list them, but have them confirm the stock and the total price before paying. Do not buy the versions with DSL (angled pins) or 2.5S (cable side).
+Hirose HNC2-2.5P-10DS (J403, J405) and HNC2-2.5P-8DS (J404) are the better choice if you can get them, in the version (02) or (55). They have the right pitch, lock, and only fit one way round. Mouser, LCSC and the broker Ovaga did not have them in December 2026. Other brokers may list them, but have them confirm the stock and the total price before paying. Do not buy the versions with DSL (angled pins) or 2.5S (cable side).
 
 Pin headers do not prevent plugging in a cable the wrong way round. S2 and S5 both have 10 pins, so they can be swapped with either type of connector. J403 carries 12V, so a wrong cable there could damage the sensors of the machine. Label S2, S3 and S5 and their pin 1 before unplugging them from the old controller. Check the wire colors, they are from the [AYAB manual](https://manual.ayab-knitting.com/1.0/development/connectors/). Pin 1 has the square pad.
 
