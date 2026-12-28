@@ -11,10 +11,10 @@ More documents: [circuit and connector pins](../docs/circuit.md), [first start o
 | Part | Note |
 | --- | --- |
 | ESP32-P4-WIFI6-DB-**UM** (SKU 35806) | "U": socket for an external antenna, "M": pins already soldered |
-| Waveshare 8.8-DSI-TOUCH-A | optional display |
+| Waveshare 8.8-DSI-TOUCH-A | optional display. Its DSI cable goes to the module, its power cable to J206, see [Display power](../docs/circuit.md#display-power-j206). |
 | USB-C charger with USB PD, 9V 3A (30W or more), and a USB-C cable | power supply, see [Power](#power) |
 
-The USB-C connector of the module points to the right. The first tall part in line with it, the coil L601 (8 mm high), is 32 mm away. The capacitors in between are at most 8.1 mm high, below the plug. Use only a "U" version: there is ground copper under the radio end, so a module with a PCB antenna would have poor reception. Display, touch, USB and antenna connect to the module, not to this board.
+The USB-C connector of the module points to the right. The first tall part in line with it, the coil L601 (8 mm high), is 32 mm away. The capacitors in between are at most 8.1 mm high, below the plug. Use only a "U" version: there is ground copper under the radio end, so a module with a PCB antenna would have poor reception. The DSI cable of the display (picture and touch), USB and antenna connect to the module. Only the power of the display comes from this board.
 
 ## Parts lists
 
@@ -48,6 +48,7 @@ Through-hole parts to solder, all other connectors stay empty:
 | Hirose HNC2-2.5P-3DS(02) (Mouser 798-HNC2-2.5P-3DS02) | 1 | J408 |
 | Harwin M20-9994046 (Mouser 855-M20-9994046) or another straight 2.54 mm pin header strip with 40 pins, 0.64 mm square | 1 | cut into 5+5 pins for J403, 5+5 for J405 and 4+4 for J404 |
 | Harwin M20-9980846 (Mouser 855-M20-9980846) or another straight 2x8 pin header, 2.54 mm | 1 | J205, optional, for [expansions](../docs/circuit.md#expansion-header-j205) |
+| JST B3B-XH-A(LF)(SN) (Mouser 306-B3BXHALFSNP) | 1 | J206, [power for the display](../docs/circuit.md#display-power-j206). Three pins of the strip above fit as well. |
 
 The holes and the plugs of the machine have a pitch of 2.50 mm. A 10-pin strip with 2.54 mm is 0.36 mm too long, and its end pins do not quite fit into the 1.1 mm holes. With two 5-pin strips, no pin is more than 0.08 mm off. File about 0.1 mm off the two ends that touch each other. Only 28 of the 40 pins are needed (30 with J605), so it is easiest to cut through a pin position and file the end back. Try the strips in the plugs of the machine before soldering.
 
@@ -99,6 +100,7 @@ Compare the placement preview with `placement-check.png`. A part that is turned 
 - SMD instead of through-hole: the 220uF capacitors, the headers J701, J702 and J806 (now vertical) and the user button (now pressed from above). J702 sits next to the user button.
 - Filter capacitors C705 and C706 of the analog sensors sit next to the module.
 - Expansion header J205 with all free GPIOs, VIN, 5V, 3.3V and ground.
+- J206 supplies the display with 5V.
 
 ## Pin map
 

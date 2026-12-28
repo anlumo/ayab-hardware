@@ -23,7 +23,7 @@ The module is not on the board yet.
    ```
 
 3. Read the chip revision in the output of the upload. It has to be **v3.1 or later**. The firmware does not support older ones.
-4. Unplug the USB cable, connect the display to the module, and plug it in again. The start screen appears.
+4. Unplug the USB cable and connect the display to the module: the DSI cable to the DSI socket, and the plug of the power cable to the pins 38 to 40, with **red at pin 40 (VBUS) and black at pin 38 (GND)**. Plug the USB cable in again. The start screen appears.
 5. Optional, only for WiFi later: run the [test for the WiFi chip](https://github.com/anlumo/ayab-firmware/blob/ayab-esp32p4/test/wifi_c5/README.md). Upload the firmware again afterwards.
 
 ## 2. Board without power
@@ -57,7 +57,8 @@ Nothing is connected, and the module is not in its sockets.
    | J806 pin 3 | no 3.3 V, because this supply comes from the module |
 
 4. If J205 is soldered, measure it as well: VIN (pin 1) like TP601, 5 V (pin 4) like J410 pin 1, and nothing at the GPIO pins 7 to 15.
-5. Nothing may get hot.
+5. Measure J206, before the display is connected for the first time: pin 1 (5V RED) like J410 pin 1, pin 2 nothing, pin 3 (GND BLACK) is ground.
+6. Nothing may get hot.
 
 No voltage at J605: the charger does not offer 9 V, or did not agree. Try another charger with USB PD. J605 can also be used as the input, see [Power](../ayab-esp32p4/README.md#power).
 
@@ -65,9 +66,10 @@ No voltage at J605: the charger does not offer 9 V, or did not agree. Try anothe
 
 1. Unplug the charger and wait until D602 and D603 are off.
 2. Put the module into its sockets. Its USB-C connector points to the right. Check that no pin is beside its socket.
-3. Connect the charger. The start screen appears.
-4. Measure again: J410 pin 1 between 4.75 and 5.30 V, J806 pin 3 about 3.3 V.
-5. Leave the display on for a few minutes. Check the 5 V again, and the temperature of U601, L601, D601, Q601 and Q604.
+3. Connect the display: the DSI cable to the module, the power cable to J206 with **red at 5V RED**.
+4. Connect the charger. The start screen appears.
+5. Measure again: J410 pin 1 between 4.75 and 5.30 V, J806 pin 3 about 3.3 V.
+6. Leave the display on for a few minutes. Check the 5 V again, and the temperature of U601, L601, D601, Q601 and Q604.
 
 ## 5. Inputs without the machine
 

@@ -1871,6 +1871,177 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ayab-lib:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ayab-lib:Conn_02x08_Odd_Even" (pin_names (offset 1.016) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
 			(property "Reference" "J" (at 1.27 10.16 0) (effects (font (size 1.27 1.27))))
 			(property "Value" "Conn_02x08_Odd_Even" (at 1.27 -12.7 0) (effects (font (size 1.27 1.27))))
@@ -2540,6 +2711,43 @@
 		(pin "1" (uuid "a73b4436-80c8-4622-b111-cddf5e14a347"))
 		(instances (project "ayab-esp32p4" (path "/ad16b75f-afc8-4717-a7c6-8dd7b69a18e2/a7e0db0f-e473-44d4-a2fe-681f732aacb2" (reference "#PWR02057") (unit 1))))
 	)
+	(wire (pts (xy 195.58 71.12) (xy 195.58 73.66)) (stroke (width 0) (type default)) (uuid "b70ae1b4-45f3-4cfd-9c0d-838720e22e4c"))
+	(wire (pts (xy 195.58 73.66) (xy 200.66 73.66)) (stroke (width 0) (type default)) (uuid "4b0bf025-ce89-4a49-bd1f-130716b46e53"))
+	(wire (pts (xy 200.66 78.74) (xy 195.58 78.74)) (stroke (width 0) (type default)) (uuid "a64c8a32-f7a0-46ff-a3e4-615c2d4d247c"))
+	(wire (pts (xy 195.58 78.74) (xy 195.58 81.28)) (stroke (width 0) (type default)) (uuid "6e99354f-40a6-4fda-962c-7f3ef5eb2141"))
+	(no_connect (at 200.66 76.2) (uuid "6cb2e421-eab4-4e9c-8948-7fd04792a0b6"))
+	(symbol (lib_id "power:+5V") (at 195.58 71.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0fb33cb6-c613-4065-94a4-48307d9a2075")
+		(property "Reference" "#PWR02058" (at 195.58 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+5V" (at 195.58 67.31 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 195.58 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 195.58 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "bfea47c3-7272-4bac-a833-e640175c1d55"))
+		(instances (project "ayab-esp32p4" (path "/ad16b75f-afc8-4717-a7c6-8dd7b69a18e2/a7e0db0f-e473-44d4-a2fe-681f732aacb2" (reference "#PWR02058") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 195.58 81.28 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2b93181b-64d6-4fe7-8d60-7ea0f9605eec")
+		(property "Reference" "#PWR02059" (at 195.58 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 195.58 86.36 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 195.58 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 195.58 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "b91b6820-8de9-441f-b61f-6b9561cccd75"))
+		(instances (project "ayab-esp32p4" (path "/ad16b75f-afc8-4717-a7c6-8dd7b69a18e2/a7e0db0f-e473-44d4-a2fe-681f732aacb2" (reference "#PWR02059") (unit 1))))
+	)
+	(symbol (lib_id "ayab-lib:Conn_01x03") (at 205.74 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "34a9f978-ec4b-4d94-9433-93006cd6f9c7")
+		(property "Reference" "J206" (at 208.28 74.93 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "DISPLAY 5V" (at 208.28 77.47 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Library:JST_XH_or_PinHeader_1x03_P2.50mm_Vertical" (at 205.74 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf" (at 205.74 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "5V for the display, fits the power cable of the Waveshare 8.8-DSI-TOUCH-A. JST XH header or 2.54 mm pin header, hand soldered." (at 205.74 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Mouser PN" "306-B3BXHALFSNP" (at 205.74 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "OEM PN" "B3B-XH-A(LF)(SN)" (at 205.74 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "OEM" "JST" (at 205.74 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC ID" "" (at 205.74 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "e822e576-0929-4143-831e-e3352f1d2814"))
+		(pin "2" (uuid "f9856e71-1d48-44f1-bb0b-22eb5acdaf5f"))
+		(pin "3" (uuid "eeff23b6-d96d-4b22-a231-957aef651a2c"))
+		(instances (project "ayab-esp32p4" (path "/ad16b75f-afc8-4717-a7c6-8dd7b69a18e2/a7e0db0f-e473-44d4-a2fe-681f732aacb2" (reference "J206") (unit 1))))
+	)
+	(text "DISPLAY POWER\nCable of the 8.8-DSI-TOUCH-A:\nred to pin 1, black to pin 3" (exclude_from_sim no) (at 187.96 62.23 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "cc4e573d-a69b-4f49-85b2-305991a09cd4"))
 	(symbol (lib_id "ayab-lib:Conn_02x08_Odd_Even") (at 248.92 134.62 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e8f52511-7ca7-4d22-95fd-60d4fff69508")
 		(property "Reference" "J205" (at 250.19 124.46 0) (effects (font (size 1.27 1.27))))
 		(property "Value" "EXPANSION" (at 250.19 147.32 0) (effects (font (size 1.27 1.27))))
@@ -5504,7 +5712,7 @@
 		(at 154.94 135.89)
 		(uuid "38b3710b-a618-443c-9f2b-c023ead1b973")
 	)
-	(text "WAVESHARE ESP32-P4-WIFI6-DB-UM ON SOCKETS\nDisplay, touch, USB and antenna connect to the module itself"
+	(text "WAVESHARE ESP32-P4-WIFI6-DB-UM ON SOCKETS\nDSI cable (with touch), USB and antenna connect to the module itself, display power to J206"
 		(exclude_from_sim no)
 		(at 78.74 95.25 0)
 		(effects

@@ -1,6 +1,7 @@
 Mouser Part Number,Manufacturer Part Number,Manufacturer,Quantity,Designator,Used for
 855-M20-7822046,M20-7822046,Harwin,2,"J203,J204",sockets for the ESP32-P4 module
 855-M20-9980846,M20-9980846,Harwin,1,J205,"optional, expansion header"
+306-B3BXHALFSNP,B3B-XH-A(LF)(SN),JST,1,J206,"power for the display, three pins of a 2.54 mm pin header fit as well"
 538-53014-1010,53014-1010,Molex,1,J401,KH900/965/CK35
 538-53014-0810,53014-0810,Molex,1,J402,KH900/965/CK35
 798-HNC22.5P10DS55,HNC2-2.5P-10DS(55),Hirose,2,"J403,J405","KH910/950, discontinued; the gold-plated (02) version fits too, see the README for a replacement"

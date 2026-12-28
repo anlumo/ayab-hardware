@@ -11,7 +11,7 @@ The board is 279.5 x 48.3 mm, 1.6 mm thick, and has 4 copper layers. All parts a
 ```text
 USB-C charger -> U602 asks for 9 V -> Q601 switch -> "12V" -> solenoids
                                                        |
-                                                       +-> U601 converter -> 5 V -> sensors, module
+                                                       +-> U601 converter -> 5 V -> sensors, module, display
                                                                                       |
                                                                     3.3 V <-----------+
 
@@ -33,7 +33,7 @@ module           -> I2C -> expander U301 -> drivers U302 to U304 -> solenoids
 | Q602, Q603 | ideal diode: lets current flow from the converter to the 5 V supply, but not back |
 
 - The net **+12V** is the solenoid supply. With a 9 V charger it has only about 8.6 V.
-- **5 V** supplies the module (pin 39) and the sensors of the machine.
+- **5 V** supplies the module (pin 39), the display (J206) and the sensors of the machine.
 - **3.3 V** comes from the module (pin 36). Without the module, there is no 3.3 V.
 - **USB cable of the module and power supply at the same time:** allowed according to the schematics. The module has an ideal diode at its USB socket as well, so neither side should feed the other one. Not measured yet.
 - **Only the USB cable of the module:** the module and the sensors work, the solenoids do not.
@@ -174,6 +174,23 @@ Seen from above, with the print on the board upright:
 - Motors, relays and other large loads need their own driver, and a diode if they have a coil. A GPIO cannot supply them.
 - For I2C parts, J803 is easier. It has GPIO4 and GPIO5.
 
+## Display power J206
+
+5 V for the Waveshare 8.8-DSI-TOUCH-A. Its power cable has a 3-pin plug and fits directly. The DSI cable still goes to the module.
+
+| Pin | Print on the board | Wire |
+| --- | --- | --- |
+| 1 (left, square pad) | 5V RED | red |
+| 2 | | not used |
+| 3 (right) | GND BLACK | black |
+
+- **Red has to be at pin 1.** If the plug is turned around, the display gets its 5 V with the wrong polarity, and that can destroy it.
+- Waveshare only says "2.54 3PIN". On the photos, the plug looks like a JST XH plug (2.50 mm), and Waveshare puts it on the pins of a Raspberry Pi. The holes of J206 take both a JST XH socket (B3B-XH-A) and three pins of a normal 2.54 mm pin header.
+- **The JST XH socket is better,** because the plug then only fits one way round. The socket itself fits into the board both ways, so put it on the plug first, then into the board with the red wire at pin 1, and solder it like this. With the cable of the photos, its two slots point to J205.
+- If the plug does not fit into the socket, use three pins of a pin header.
+- The cable is only about 11 cm long.
+- The display needs 4.75 to 5.30 V and a supply of at least 0.43 A. It shares the 2 A of the converter U601 with the module and the sensors. According to the schematics, it also works with only the USB cable of the module.
+
 ## Headers, jumpers and test points
 
 | Header | Pins |
@@ -182,6 +199,7 @@ Seen from above, with the print on the board upright:
 | J702 `5V` | 1 encoder A, 2 encoder B, 3 belt phase, 4 left sensor, 5 right sensor, 6 KH910 knit, 7 KH910 lace, 8 free channel. Signals as they come from the machine. |
 | J803 user I2C (JST SH, 1 mm) | 1 SCL, 2 SDA, 3 supply, 4 ground |
 | J806 `MCP-I2C` | 1 SCL, 2 SDA, 3 supply, 4 ground. This is the bus of the solenoid expander. |
+| J206 | 1 5 V, 2 not used, 3 ground, see [Display power](#display-power-j206) |
 | J605 | + and -, 9 to 12 V, see [Input voltage](#input-voltage) |
 
 | Jumper | As delivered | Changed |
