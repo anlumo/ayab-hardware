@@ -14,6 +14,8 @@ The sockets J203 and J204 also take a [Luckfox Lyra](https://wiki.luckfox.com/Lu
 
 - The module needs pin headers, soldered so that the pins point down.
 - The USB-C connector points to the right, like the one of the ESP32-P4 module.
+- The holes for the pin headers were compared with the sockets in the 3D models of Luckfox: 2 x 20 holes with 2.54 mm, 17.78 mm between the rows. They match.
+- **Lyra Plus:** at the end with the Ethernet socket, four pins reach 9 mm down. With the sockets J203 and J204 (8.5 mm) and usual pin headers (2.5 mm spacer), about 2 mm are left above the board. There are no parts below these pins, only tracks under the solder mask. Check the gap before switching on. If it is too small, shorten the pins.
 - The pictures of the Lyra Plus number the pins in another way (1, 3, 5 on the left). The positions are the same.
 
 ## Pins
