@@ -59,6 +59,6 @@ The numbers on the board are the GPIO numbers of the ESP32-P4.
 
 ## To be measured
 
-- The 3.3 V of the Lyra under load. The board takes its 3.3 V from the module, most of it for the buzzer (about 0.1 A). Luckfox does not say how much the Lyra can deliver.
+- The 3.3 V of the Lyra under load. The board takes its 3.3 V from the module, but only for small loads: level shifter, port expander, LEDs and pull-up resistors. The buzzer runs on 5 V. Luckfox does not say how much the Lyra can deliver.
 - The 5 V supply with the Lyra and the display (U601 delivers 2 A).
 - The voltage at J701 pins 4 and 5 with a carriage in front of each sensor, **before the Lyra is plugged in**. It has to stay below 1.8 V.

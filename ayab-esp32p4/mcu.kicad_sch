@@ -3372,6 +3372,17 @@
 		(pin "1" (uuid "0c6937e2-5294-4d80-b041-0e16539a1797"))
 		(instances (project "ayab-esp32p4" (path "/ad16b75f-afc8-4717-a7c6-8dd7b69a18e2/a7e0db0f-e473-44d4-a2fe-681f732aacb2" (reference "#PWR02062") (unit 1))))
 	)
+	(text "Buzzer: 2.5 to 4.5V.\nR212 leaves about 3.1V\nof the 5V."
+		(exclude_from_sim no)
+		(at 256.54 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "5b1f6a52-0c1e-4c37-9f0e-2d5a7c3e8b41")
+	)
 	(text "USB DEBUG PORT OF THE ESP32-P4\nPower is not connected: this port does not supply the board.\nWithout function with a Lyra" (exclude_from_sim no) (at 104.14 27.94 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a6779aa9-c260-4295-801e-4c3fbb437eec"))
 	(symbol (lib_id "power:+12V") (at 228.6 127.0 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b0d36a7a-3446-4eac-a90d-fb564be64910")
 		(property "Reference" "#PWR02051" (at 228.6 127.0 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -3586,7 +3597,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "power:+5V")
 		(at 247.65 33.02 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3604,7 +3615,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3V3"
+		(property "Value" "+5V"
 			(at 247.65 27.94 0)
 			(effects
 				(font
@@ -4538,7 +4549,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0R"
+		(property "Value" "10R"
 			(at 254 55.88 0)
 			(effects
 				(font
@@ -4547,7 +4558,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:R_0603_1608Metric"
+		(property "Footprint" "Library:R_1206_3216Metric"
 			(at 251.46 54.61 0)
 			(effects
 				(font
@@ -4574,7 +4585,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC ID" "C21189"
+		(property "LCSC ID" "C17903"
 			(at 251.46 54.61 0)
 			(effects
 				(font
@@ -4592,7 +4603,7 @@
 				(hide yes)
 			)
 		)
-		(property "Package" "0603"
+		(property "Package" "1206"
 			(at 251.46 54.61 0)
 			(effects
 				(font
@@ -4601,7 +4612,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEM PN" "0603WAF0000T5E"
+		(property "OEM PN" "1206W4F100JT5E"
 			(at 251.46 54.61 0)
 			(effects
 				(font
@@ -4619,7 +4630,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser PN" "71-CRCW06030000Z0EC "
+		(property "Mouser PN" ""
 			(at 251.46 54.61 0)
 			(effects
 				(font

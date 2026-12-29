@@ -33,7 +33,7 @@ module           -> I2C -> expander U301 -> drivers U302 to U304 -> solenoids
 | Q602, Q603 | ideal diode: lets current flow from the converter to the 5 V supply, but not back |
 
 - The net **+12V** is the solenoid supply. With a 9 V charger it has only about 8.6 V.
-- **5 V** supplies the module (pin 39), the display (J206) and the sensors of the machine.
+- **5 V** supplies the module (pin 39), the display (J206), the buzzer and the sensors of the machine.
 - **3.3 V** comes from the module (pin 36). Without the module, there is no 3.3 V.
 - **USB cable of the module and power supply at the same time:** allowed according to the schematics. The module has an ideal diode at its USB socket as well, so neither side should feed the other one. Not measured yet.
 - **Only the USB cable of the module:** the module and the sensors work, the solenoids do not.
@@ -240,7 +240,7 @@ To change J802 or J804, cut the connection between the closed pads first, then c
 | D201 yellow, D202 green | controlled by the firmware, on when the GPIO is low |
 | D203 red | connected in the same way, but not used by the firmware |
 | SW201 | user button, not used by the firmware |
-| BUZZER201 | controlled by the firmware through Q201 |
+| BUZZER201 | controlled by the firmware through Q201. It is made for 2.5 to 4.5 V and runs on 5 V, so R212 (10 Ohm) is in series with it. That leaves about 3.1 V (calculated). |
 
 ## Parts that are not fitted
 
