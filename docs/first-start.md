@@ -77,7 +77,7 @@ Open *Hardware test* on the start screen. Without a machine, it shows this:
 
 | Signal | Nothing connected |
 | --- | --- |
-| Left sensor, Right sensor | about 360 |
+| Left sensor, Right sensor | about 250 |
 | KH910 K, KH910 L | both light |
 | Encoder A, Encoder B, Belt phase | undefined, they can flicker |
 

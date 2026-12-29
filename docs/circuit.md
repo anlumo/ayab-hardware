@@ -1,6 +1,6 @@
 # Circuit of the AYAB-ESP32-P4 board
 
-Describes P4 rev A. The pin tables come from the netlist of the schematic. GPIO numbers are in the [pin map](../ayab-esp32p4/README.md#pin-map) of the board README.
+Describes P4 rev A with the ESP32-P4 module. What is different with a Luckfox Lyra is in [its own document](lyra.md). The pin tables come from the netlist of the schematic. GPIO numbers are in the [pin map](../ayab-esp32p4/README.md#pin-map) of the board README.
 
 ![Board from above](board.png)
 
@@ -144,12 +144,12 @@ The level shifter U701 (SN74LVC4245) converts the 5 V signals of the machine to 
                |
                +--- 10 nF to ground, module
                |
-              15k
+              5.1k
                |
              ground
 ```
 
-The module gets 0.6 x the sensor voltage. With nothing connected, that is 5.08 V x 15 / (47 + 10 + 15) = 1.06 V. The firmware shows this as about 360 on its scale from 0 to 1023. A carriage is in front of the sensor below 200 or above 600.
+The module gets 0.34 x the sensor voltage, 1.72 V at most. That is low enough for the analog inputs of the [Luckfox Lyra](lyra.md), which only take 1.8 V. With nothing connected, it is 5.08 V x 5.1 / (47 + 10 + 5.1) = 0.42 V. The firmware shows this as about 250 on its scale from 0 to 1023. A carriage is in front of the sensor below 200 or above 600.
 
 ## Expansion header J205
 
@@ -159,20 +159,21 @@ Seen from above, with the print on the board upright:
 
 | Row | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Top | 2: ground | 4: 5 V | 6: ground | 8: GPIO25 | 10: GPIO47 | 12: GPIO49 | 14: GPIO51 | 16: ground |
-| Bottom | 1: VIN | 3: ground | 5: 3.3 V | 7: GPIO24 | 9: GPIO46 | 11: GPIO48 | 13: GPIO50 | 15: GPIO52 |
+| Top | 2: ground | 4: 5 V | 6: ground | 8: GPIO25 | 10: GPIO47 | 12: GPIO29 | 14: GPIO51 | 16: ground |
+| Bottom | 1: VIN | 3: ground | 5: 3.3 V | 7: GPIO24 | 9: GPIO46 | 11: GPIO48 | 13: GPIO28 | 15: GPIO52 |
 
 | Pins | Note |
 | --- | --- |
 | all GPIOs | 3.3 V only. They go directly to the chip, without any protection. |
-| GPIO49 to 52 | digital or analog (ADC2) |
+| GPIO51, 52 | digital or analog (ADC2) |
 | GPIO46 to 48 | get their supply from the internal regulator LDO 4 of the chip, together with the SD card. The firmware has to switch it on before these pins work. |
-| GPIO24, 25 | also the USB debug port of the chip |
+| GPIO24, 25 | the USB debug port of the chip. Leave them free if you want to use it. |
 | VIN | the net +12V: about 8.6 V with a 9 V charger. **Never connect it to a GPIO.** |
 | 5 V, 3.3 V | shared with the module and the display. How much current is left was not measured, so use them for small loads only. |
 
 - Motors, relays and other large loads need their own driver, and a diode if they have a coil. A GPIO cannot supply them.
 - For I2C parts, J803 is easier. It has GPIO4 and GPIO5.
+- With a Luckfox Lyra, some of these pins have another use, see [there](lyra.md#expansion-header-j205).
 
 ## Display power J206
 

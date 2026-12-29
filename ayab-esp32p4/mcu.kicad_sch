@@ -2244,16 +2244,10 @@
 		)
 		(uuid "3b880c2d-9237-421f-9572-4ad5e11a4bc4")
 	)
-	(wire
-		(pts
-			(xy 45.72 125.73) (xy 93.98 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d52dab3-66e4-4826-b211-f90d73b31b93")
-	)
+	(wire (pts (xy 45.72 125.73) (xy 60.96 125.73)) (stroke (width 0) (type default)) (uuid "1774dd96-02e7-4d9b-92b9-a3919957f5c7"))
+	(label "BUTTON" (at 60.96 125.73 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7a0ba59d-3522-4ba3-9057-871c8136c2ff"))
+	(wire (pts (xy 93.98 125.73) (xy 83.82 125.73)) (stroke (width 0) (type default)) (uuid "4b299cbb-2a76-4675-8b5f-c23dfa0f1464"))
+	(label "GPIO28" (at 83.82 125.73 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "54b0e284-5332-4d02-abeb-667068af7487"))
 	(wire
 		(pts
 			(xy 55.88 99.06) (xy 69.85 99.06)
@@ -2264,16 +2258,8 @@
 		)
 		(uuid "40c96465-5797-416d-95c8-06ee1ad4b003")
 	)
-	(wire
-		(pts
-			(xy 93.98 123.19) (xy 55.88 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48cb2b38-3465-41c1-9184-0adf0e12fe5f")
-	)
+	(wire (pts (xy 55.88 123.19) (xy 66.04 123.19)) (stroke (width 0) (type default)) (uuid "883b291e-5543-4f56-a72e-5bfae0552c6e"))
+	(wire (pts (xy 93.98 123.19) (xy 83.82 123.19)) (stroke (width 0) (type default)) (uuid "d4cf6aca-c271-49cb-a095-3bbe59c82d9a"))
 	(wire
 		(pts
 			(xy 241.3 71.12) (xy 241.3 73.66)
@@ -2594,16 +2580,8 @@
 		)
 		(uuid "475427bd-e90c-4b82-ab67-2938f052ea66")
 	)
-	(label "YEL"
-		(at 85.09 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6d6ded85-9f01-4728-958f-dedf3e29127d")
-	)
+	(label "YEL" (at 66.04 123.19 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8463a15e-78fa-4adc-8721-310ee50c4f1b"))
+	(label "GPIO29" (at 83.82 123.19 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "fa44a956-7d99-4480-8650-6a8d3e87f898"))
 	(label "BUZZER"
 		(at 232.41 63.5 0)
 		(effects
@@ -2617,9 +2595,9 @@
 	(label "GPIO52" (at 93.98 110.49 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d3e20682-0653-4448-9072-058b26a068f7"))
 	(label "GPIO51" (at 93.98 113.03 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "38ed47b5-ecdb-471a-a46c-74a5db024878"))
 	(wire (pts (xy 93.98 130.81) (xy 83.82 130.81)) (stroke (width 0) (type default)) (uuid "d2bb2fb7-2c83-4923-a3a7-0b449670d04d"))
-	(label "GPIO50" (at 83.82 130.81 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "23e30649-1227-43c5-8682-07a27d8fde76"))
+	(label "BUZZER" (at 83.82 130.81 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a025a6ff-9c46-436c-9b09-61b3125ef38d"))
 	(wire (pts (xy 93.98 133.35) (xy 83.82 133.35)) (stroke (width 0) (type default)) (uuid "5095a9e7-c5ea-4d3b-a736-56244e3ead10"))
-	(label "GPIO49" (at 83.82 133.35 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "22140c83-2470-4d27-a9bd-b0219c2dcbfb"))
+	(label "YEL" (at 83.82 133.35 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "10b58e89-bebc-487d-99c0-bec9df5551ba"))
 	(wire (pts (xy 93.98 156.21) (xy 83.82 156.21)) (stroke (width 0) (type default)) (uuid "3c32e151-993f-4a41-9d89-4de4c240af6d"))
 	(label "GPIO24" (at 83.82 156.21 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "84f868ab-a8af-42f4-a3c5-5c7c3ae95b6a"))
 	(wire (pts (xy 93.98 158.75) (xy 83.82 158.75)) (stroke (width 0) (type default)) (uuid "6a94f3b7-0598-45ef-8a05-6d998faf9871"))
@@ -2695,9 +2673,9 @@
 	(wire (pts (xy 243.84 139.7) (xy 236.22 139.7)) (stroke (width 0) (type default)) (uuid "14a70c9b-3b84-47d4-b6df-ba60d49143ae"))
 	(label "GPIO48" (at 236.22 139.7 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "4a92f4de-a28d-4b37-95f6-6a3f9c12605e"))
 	(wire (pts (xy 256.54 139.7) (xy 264.16 139.7)) (stroke (width 0) (type default)) (uuid "8a72db1b-e3e2-46c0-b5a0-5794acb39a77"))
-	(label "GPIO49" (at 264.16 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c8c03736-4ca0-4e51-abac-26d0fea172d2"))
+	(label "GPIO29" (at 264.16 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "df752d36-b697-47c7-8d47-2d207229c299"))
 	(wire (pts (xy 243.84 142.24) (xy 236.22 142.24)) (stroke (width 0) (type default)) (uuid "799a0abe-e0a4-401c-a2df-cdecdc9671a5"))
-	(label "GPIO50" (at 236.22 142.24 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "dedf2d28-5417-40e7-bbd7-cb8226563ff4"))
+	(label "GPIO28" (at 236.22 142.24 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "62b80daf-8925-4971-84b7-291dab1e3f24"))
 	(wire (pts (xy 256.54 142.24) (xy 264.16 142.24)) (stroke (width 0) (type default)) (uuid "0bda3206-53ee-44ee-a107-687a7f515971"))
 	(label "GPIO51" (at 264.16 142.24 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6399242b-be2b-4854-90f3-4d95f9b7d212"))
 	(wire (pts (xy 243.84 144.78) (xy 236.22 144.78)) (stroke (width 0) (type default)) (uuid "7c60e402-b331-4cd7-87fd-150fafbe6a65"))
@@ -2776,7 +2754,7 @@
 		(pin "16" (uuid "09b9302b-ee19-4603-adb2-d971eddd4f17"))
 		(instances (project "ayab-esp32p4" (path "/ad16b75f-afc8-4717-a7c6-8dd7b69a18e2/a7e0db0f-e473-44d4-a2fe-681f732aacb2" (reference "J205") (unit 1))))
 	)
-	(text "EXPANSION\nGPIO24/25: USB debug port\nGPIO46-48: only work while LDO 4 (SD card supply) is on\nGPIO49-52: also analog (ADC2)\nAll GPIOs 3.3V, +12V is the input voltage (about 9V)" (exclude_from_sim no) (at 226.06 113.03 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "114cefb5-4874-4c73-961b-d68732a61f0d"))
+	(text "EXPANSION\nGPIO24/25: USB debug port\nGPIO46-48: only work while LDO 4 (SD card supply) is on\nGPIO51/52: also analog (ADC2)\nAll GPIOs 3.3V, +12V is the input voltage (about 9V)" (exclude_from_sim no) (at 226.06 113.03 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "114cefb5-4874-4c73-961b-d68732a61f0d"))
 	(symbol
 		(lib_id "power:GND")
 		(at 33.02 135.89 0)
@@ -5595,17 +5573,8 @@
 		(uuid "cdd40c83-9574-4f5b-94ad-f7c8e03353bd")
 	)
 	(hierarchical_label "I2C0_SCL" (shape output) (at 78.74 146.05 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e3a544de-c7b5-4f80-bc77-607510f987e0"))
-	(wire
-		(pts
-			(xy 154.94 123.19) (xy 175.26 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4443ec5f-486c-49ca-970a-808731919733")
-	)
-	(hierarchical_label "KH910_R_L" (shape input) (at 175.26 123.19 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "aeea4df5-6b02-4136-8c99-5055c56c9069"))
+	(wire (pts (xy 154.94 123.19) (xy 163.83 123.19)) (stroke (width 0) (type default)) (uuid "a53cb57a-e7cf-455c-b392-fc2c54eb6253"))
+	(label "BUTTON" (at 163.83 123.19 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d1b0c929-8736-4d80-9dbf-d137f1b04ef9"))
 	(wire
 		(pts
 			(xy 154.94 125.73) (xy 175.26 125.73)
@@ -5672,26 +5641,8 @@
 		(uuid "6c3a1733-0bbc-4327-a413-afa71cac5baa")
 	)
 	(hierarchical_label "ENC_A" (shape input) (at 175.26 148.59 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "97159ec2-46c4-4a7e-98d9-ca7105b11023"))
-	(wire
-		(pts
-			(xy 154.94 138.43) (xy 163.83 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0de5fcf6-c8c3-49b6-865f-9b1063742451")
-	)
-	(label "BUZZER"
-		(at 163.83 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "180762fb-446a-469a-95ce-e6e15888583d")
-	)
+	(wire (pts (xy 154.94 138.43) (xy 175.26 138.43)) (stroke (width 0) (type default)) (uuid "35c6b1df-5bc4-4d8d-830d-ed05bd0434fa"))
+	(hierarchical_label "KH910_R_L" (shape input) (at 175.26 138.43 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0705b915-cafc-4d95-8b6f-657620ec212e"))
 	(no_connect
 		(at 93.98 148.59)
 		(uuid "5bb34848-f1b7-4da6-8eaa-f8f0c37b7db4")
@@ -5712,39 +5663,9 @@
 		(at 154.94 135.89)
 		(uuid "38b3710b-a618-443c-9f2b-c023ead1b973")
 	)
-	(text "WAVESHARE ESP32-P4-WIFI6-DB-UM ON SOCKETS\nDSI cable (with touch), USB and antenna connect to the module itself, display power to J206"
-		(exclude_from_sim no)
-		(at 78.74 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5c0b3c85-cc39-44bd-9622-8e4e1bf6a7e6")
-	)
-	(text "GPIO7/8: I2C bus of the display, touch and audio, kept free\nGPIO24/25 and GPIO46-52: not used, on J205 for expansion"
-		(exclude_from_sim no)
-		(at 78.74 172.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fbd949d1-d2e7-4dbe-b5ab-8abe1e0ffee2")
-	)
-	(text "Sensor inputs GPIO20-23: ADC1, 0-3.3V"
-		(exclude_from_sim no)
-		(at 177.8 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a115d4d4-d38f-45ca-8c0e-2ed017b60518")
-	)
+	(text "WAVESHARE ESP32-P4-WIFI6-DB-UM OR LUCKFOX LYRA / LYRA PLUS ON SOCKETS\nDSI cable (with touch) and USB connect to the module itself, display power to J206" (exclude_from_sim no) (at 78.74 95.25 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5c0b3c85-cc39-44bd-9622-8e4e1bf6a7e6"))
+	(text "GPIO7/8: I2C bus of the display, touch and audio, kept free\nGPIO24/25: USB debug port of the ESP32-P4, also on J205\nGPIO28/29, GPIO46-48, GPIO51/52: not used, on J205 for expansion\n\nDifferent on the Lyra (numbers = pins of J203/J204):\n1/2 serial console, 6/7 I2C of the touch screen,\n31/32 analog inputs for 1.8V at most, 35 not connected" (exclude_from_sim no) (at 78.74 186.69 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fbd949d1-d2e7-4dbe-b5ab-8abe1e0ffee2"))
+	(text "ADC1, 0-1.72V\n(Lyra: 1.8V at most)" (exclude_from_sim no) (at 191.77 133.35 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a115d4d4-d38f-45ca-8c0e-2ed017b60518"))
 	(text "BUZZER"
 		(exclude_from_sim no)
 		(at 232.41 27.94 0)

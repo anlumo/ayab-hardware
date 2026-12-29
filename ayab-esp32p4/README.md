@@ -4,13 +4,13 @@ Controller board for Brother knitting machines, built around a [Waveshare ESP32-
 
 **Status: P4 rev A, not built or tested yet.** The firmware is in the branch [ayab-esp32p4](https://github.com/anlumo/ayab-firmware/tree/ayab-esp32p4) of a fork of ayab-firmware, not tested on hardware yet either.
 
-More documents: [circuit and connector pins](../docs/circuit.md), [first start of a new board](../docs/first-start.md), [production files](../docs/production-files.md).
+More documents: [circuit and connector pins](../docs/circuit.md), [first start of a new board](../docs/first-start.md), [production files](../docs/production-files.md), [Luckfox Lyra instead of the ESP32-P4](../docs/lyra.md).
 
 ## What to buy
 
 | Part | Note |
 | --- | --- |
-| ESP32-P4-WIFI6-DB-**UM** (SKU 35806) | "U": socket for an external antenna, "M": pins already soldered |
+| ESP32-P4-WIFI6-DB-**UM** (SKU 35806) | "U": socket for an external antenna, "M": pins already soldered. The board also takes a [Luckfox Lyra](../docs/lyra.md), but there is no firmware for it. |
 | Waveshare 8.8-DSI-TOUCH-A | optional display. Its DSI cable goes to the module, its power cable to J206, see [Display power](../docs/circuit.md#display-power-j206). |
 | USB-C charger with USB PD, 9V 3A (30W or more), and a USB-C cable | power supply, see [Power](#power) |
 
@@ -101,22 +101,23 @@ Compare the placement preview with `placement-check.png`. A part that is turned 
 - Filter capacitors C705 and C706 of the analog sensors sit next to the module.
 - Expansion header J205 with all free GPIOs, VIN, 5V, 3.3V and ground.
 - J206 supplies the display with 5V.
+- The sockets also take a Luckfox Lyra or Lyra Plus, see [Luckfox Lyra](../docs/lyra.md).
 
 ## Pin map
 
 | Signal | GPIO | Note |
 | --- | --- | --- |
 | Encoder A / B / belt phase | 33 / 32 / 27 | through the level shifter |
-| Left sensor | 23 | analog, 0.6 x sensor voltage |
-| Right sensor | 22 | analog, 0.6 x sensor voltage, all machines except KH910/950 |
+| Left sensor | 23 | analog, 0.34 x sensor voltage |
+| Right sensor | 22 | analog, 0.34 x sensor voltage, all machines except KH910/950 |
 | KH910/950 right sensor, knit | 21 | digital, active low |
-| KH910/950 right sensor, lace | 20 | digital, active high |
+| KH910/950 right sensor, lace | 26 | digital, active high |
 | Solenoid expander MCP23017 SDA / SCL | 3 / 2 | |
 | User I2C SDA / SCL (J803) | 5 / 4 | |
-| Buzzer | 26 | |
-| LED red / green / yellow | 31 / 30 / 29 | active low |
-| User button | 28 | active low |
-| Expansion header J205 | 24, 25, 46 to 52 | not used by the firmware, see [pins and limits](../docs/circuit.md#expansion-header-j205) |
+| Buzzer | 50 | |
+| LED red / green / yellow | 31 / 30 / 49 | active low |
+| User button | 20 | active low |
+| Expansion header J205 | 24, 25, 28, 29, 46 to 48, 51, 52 | not used by the firmware, see [pins and limits](../docs/circuit.md#expansion-header-j205) |
 
 Not used on purpose: GPIO7/8 (I2C bus of the display, touch and audio).
 
