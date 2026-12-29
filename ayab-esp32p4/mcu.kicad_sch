@@ -13,6 +13,659 @@
 		(comment 2 "distributed under CC-BY-SA-4.0")
 	)
 	(lib_symbols
+		(symbol "ayab-lib:USB_C_Receptacle_USB2.0"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J601"
+				(at 0 22.86 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "USB_C_Receptacle_USB2.0"
+				(at 0 20.32 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+				(at 3.81 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+				(at 3.81 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "USB 2.0-only Type-C Receptacle connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "usb universal serial bus type-C USB2.0"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "USB*C*Receptacle*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "USB_C_Receptacle_USB2.0_0_0"
+				(rectangle
+					(start -0.254 -17.78)
+					(end 0.254 -16.764)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 15.494)
+					(end 9.144 14.986)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 10.414)
+					(end 9.144 9.906)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 7.874)
+					(end 9.144 7.366)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -12.446)
+					(end 9.144 -12.954)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -14.986)
+					(end 9.144 -15.494)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USB_C_Receptacle_USB2.0_0_1"
+				(rectangle
+					(start -10.16 17.78)
+					(end 10.16 -17.78)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -8.89 -3.81) (xy -8.89 3.81)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -7.62 -3.81)
+					(end -6.35 3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -7.62 3.81)
+					(mid -6.985 4.4423)
+					(end -6.35 3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -7.62 3.81)
+					(mid -6.985 4.4423)
+					(end -6.35 3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -8.89 3.81)
+					(mid -6.985 5.7067)
+					(end -5.08 3.81)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -5.08 -3.81)
+					(mid -6.985 -5.7067)
+					(end -8.89 -3.81)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -6.35 -3.81)
+					(mid -6.985 -4.4423)
+					(end -7.62 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -6.35 -3.81)
+					(mid -6.985 -4.4423)
+					(end -7.62 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 3.81) (xy -5.08 -3.81)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 1.143)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 4.318) (xy 0 6.858) (xy 1.27 4.318) (xy -1.27 4.318)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.032) (xy 2.54 0.508) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.302) (xy -2.54 -0.762) (xy -2.54 0.508)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.842) (xy 0 4.318)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -5.842)
+					(radius 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 1.905 1.778)
+					(end 3.175 3.048)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "USB_C_Receptacle_USB2.0_1_1"
+				(pin passive line
+					(at -7.62 -22.86 90)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -22.86 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -22.86 90)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -22.86 90)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -22.86 90)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 15.24 180)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 15.24 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 15.24 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 15.24 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 10.16 180)
+					(length 5.08)
+					(name "CC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(name "CC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 3.81 180)
+					(length 5.08)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 1.27 180)
+					(length 5.08)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -3.81 180)
+					(length 5.08)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -6.35 180)
+					(length 5.08)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -12.7 180)
+					(length 5.08)
+					(name "SBU1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -15.24 180)
+					(length 5.08)
+					(name "SBU2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ayab-lib:AO3400A"
 			(pin_names
 				(hide yes)
@@ -2609,6 +3262,117 @@
 	(wire (pts (xy 154.94 158.75) (xy 163.83 158.75)) (stroke (width 0) (type default)) (uuid "1e0f758b-71f6-4108-95b2-4b674ad17861"))
 	(label "GPIO48" (at 163.83 158.75 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "37d77ca6-7e65-4426-8ccc-5cbd27d817a9"))
 	(wire (pts (xy 243.84 127.0) (xy 228.6 127.0)) (stroke (width 0) (type default)) (uuid "695723f8-90e2-42a4-8696-18e233c66bc1"))
+	(symbol (lib_id "ayab-lib:USB_C_Receptacle_USB2.0") (at 86.36 45.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "84d7c86e-78c8-449e-9ff0-9bc1ed3f9442")
+		(property "Reference" "J207" (at 86.36 24.13 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "USB DEBUG" (at 86.36 26.67 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Library:USB_C_Receptacle_HRO_TYPE-C-31-M-12" (at 86.36 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 86.36 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Package" "SMD" (at 86.36 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC ID" "C165948" (at 86.36 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "OEM PN" "TYPE-C-31-M-12" (at 86.36 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "OEM" "Korean Hroparts Elec" (at 86.36 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Mouser PN" "" (at 86.36 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "USB port for debugging, connected to the USB serial/JTAG unit of the ESP32-P4. It does not supply the board." (at 86.36 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "A1" (uuid "e158d503-7f73-4c1f-90bb-bca0c9eff5ae"))
+		(pin "A12" (uuid "b2d2548c-bc1d-450d-a33e-1bbd34db06f5"))
+		(pin "A4" (uuid "4383d2ed-03f3-4f7f-ae60-9bd2eddc5dac"))
+		(pin "A5" (uuid "339da688-9162-4645-adeb-c1547a7a688f"))
+		(pin "A6" (uuid "07fea764-6dd1-4051-a55b-75639af9478a"))
+		(pin "A7" (uuid "7f842728-d8c7-4df6-a837-3e2b2a9be49f"))
+		(pin "A8" (uuid "eae8f564-af2e-49ab-913b-7c12f2901c20"))
+		(pin "A9" (uuid "16b2532a-5125-41f1-a664-7c15ce2acff9"))
+		(pin "B1" (uuid "e4e2430a-b718-4925-8dab-c6c735acbbfb"))
+		(pin "B12" (uuid "09a14eb9-bd0b-4514-b114-2210f2ead614"))
+		(pin "B4" (uuid "f357a86a-c0e9-425c-b7ec-c3c7f3f99415"))
+		(pin "B5" (uuid "590b7b0c-c722-415a-abf0-1eb93d84611e"))
+		(pin "B6" (uuid "2731dd6f-4249-4599-b57a-18d4b685cb3f"))
+		(pin "B7" (uuid "5f303d9a-03ad-4706-8748-7f1da4797133"))
+		(pin "B8" (uuid "8417de8e-e3cb-46c9-a2ab-3f6f4ebfe369"))
+		(pin "B9" (uuid "74c02efa-199f-4bf2-bdee-081684cd7057"))
+		(pin "S1" (uuid "b98c7468-222b-4323-abc8-7d42d6517c2d"))
+		(instances (project "ayab-esp32p4" (path "/ad16b75f-afc8-4717-a7c6-8dd7b69a18e2/a7e0db0f-e473-44d4-a2fe-681f732aacb2" (reference "J207") (unit 1))))
+	)
+	(no_connect (at 101.6 30.48) (uuid "978f45da-a7e5-4892-9b12-aeedc6dec398"))
+	(no_connect (at 101.6 58.42) (uuid "19be783a-2259-4eca-a452-a5d571dfc348"))
+	(no_connect (at 101.6 60.96) (uuid "4fe30731-3697-49eb-afb5-8aa9ff3ee9d5"))
+	(wire (pts (xy 101.6 41.91) (xy 106.68 41.91)) (stroke (width 0) (type default)) (uuid "9478b8f9-d234-4b5d-a813-9d76ac435759"))
+	(wire (pts (xy 101.6 44.45) (xy 106.68 44.45)) (stroke (width 0) (type default)) (uuid "e284b0e1-f9db-41ec-81cd-e25bd8b292a8"))
+	(wire (pts (xy 106.68 41.91) (xy 106.68 44.45)) (stroke (width 0) (type default)) (uuid "91746d92-43a4-466b-bbdb-229038133e5c"))
+	(wire (pts (xy 106.68 41.91) (xy 116.84 41.91)) (stroke (width 0) (type default)) (uuid "f4e8c8e3-92c9-4b06-b739-aec2b48a5325"))
+	(junction (at 106.68 41.91) (diameter 0) (color 0 0 0 0) (uuid "e044099b-c226-49ae-acb5-076cdb033fb6"))
+	(label "GPIO24" (at 116.84 41.91 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b59b88e8-9b5e-4223-b06a-54506c83e91f"))
+	(wire (pts (xy 101.6 49.53) (xy 106.68 49.53)) (stroke (width 0) (type default)) (uuid "dc363050-4e21-414b-b69a-a543ba3730f9"))
+	(wire (pts (xy 101.6 52.07) (xy 106.68 52.07)) (stroke (width 0) (type default)) (uuid "f599b0a6-26d8-401b-a624-a46b7db6a8d1"))
+	(wire (pts (xy 106.68 49.53) (xy 106.68 52.07)) (stroke (width 0) (type default)) (uuid "93a2295d-19b8-48af-9fa9-ac30c4f187de"))
+	(wire (pts (xy 106.68 49.53) (xy 116.84 49.53)) (stroke (width 0) (type default)) (uuid "7748023b-da2e-45d6-831b-17e10f1688f8"))
+	(junction (at 106.68 49.53) (diameter 0) (color 0 0 0 0) (uuid "985ba373-b529-4db5-876e-025e8a4f980e"))
+	(label "GPIO25" (at 116.84 49.53 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8a0cbf16-ed3e-4b91-91b5-500df36b0163"))
+	(wire (pts (xy 101.6 35.56) (xy 139.7 35.56)) (stroke (width 0) (type default)) (uuid "b82edae2-518d-489f-8125-0f7eb8f333ba"))
+	(wire (pts (xy 139.7 35.56) (xy 139.7 40.64)) (stroke (width 0) (type default)) (uuid "51e3850d-330f-4faa-9346-a576df65ed0f"))
+	(symbol (lib_id "ayab-lib:R_Small_US") (at 139.7 43.18 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b8ca4681-27ae-4b44-aec7-d5f58e6d0f77")
+		(property "Reference" "R213" (at 142.24 41.91 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "5k1" (at 142.24 44.45 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Library:R_0603_1608Metric" (at 139.7 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 139.7 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 139.7 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC ID" "C23186" (at 139.7 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Voltage rating" "" (at 139.7 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Package" "0603" (at 139.7 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "OEM PN" "0603WAF5101T5E" (at 139.7 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "OEM" "UNI-ROYAL(Uniroyal Elec)" (at 139.7 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Mouser PN" "603-AC0603FR-135K1L " (at 139.7 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "8b9d6193-ec00-4a4c-aaab-5300d261bafd"))
+		(pin "2" (uuid "fc67e82b-f2f0-4039-8481-66bd851628aa"))
+		(instances (project "ayab-esp32p4" (path "/ad16b75f-afc8-4717-a7c6-8dd7b69a18e2/a7e0db0f-e473-44d4-a2fe-681f732aacb2" (reference "R213") (unit 1))))
+	)
+	(wire (pts (xy 139.7 45.72) (xy 139.7 48.26)) (stroke (width 0) (type default)) (uuid "46351d62-9c2b-42d0-ad42-1d4db8516505"))
+	(wire (pts (xy 101.6 38.1) (xy 129.54 38.1)) (stroke (width 0) (type default)) (uuid "c5ab9afc-0615-40dd-871a-0dd55c105fdf"))
+	(wire (pts (xy 129.54 38.1) (xy 129.54 40.64)) (stroke (width 0) (type default)) (uuid "7f1a9906-c76b-417a-8fe4-e0251f5e8c01"))
+	(symbol (lib_id "ayab-lib:R_Small_US") (at 129.54 43.18 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "152cca32-353c-4560-aabc-15ff87e2690a")
+		(property "Reference" "R214" (at 132.08 41.91 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "5k1" (at 132.08 44.45 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Library:R_0603_1608Metric" (at 129.54 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 129.54 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 129.54 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC ID" "C23186" (at 129.54 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Voltage rating" "" (at 129.54 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Package" "0603" (at 129.54 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "OEM PN" "0603WAF5101T5E" (at 129.54 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "OEM" "UNI-ROYAL(Uniroyal Elec)" (at 129.54 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Mouser PN" "603-AC0603FR-135K1L " (at 129.54 43.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "66007f8d-dea4-4773-8415-d13659241763"))
+		(pin "2" (uuid "13928155-0528-429e-9b13-df5833bcade8"))
+		(instances (project "ayab-esp32p4" (path "/ad16b75f-afc8-4717-a7c6-8dd7b69a18e2/a7e0db0f-e473-44d4-a2fe-681f732aacb2" (reference "R214") (unit 1))))
+	)
+	(wire (pts (xy 129.54 45.72) (xy 129.54 48.26)) (stroke (width 0) (type default)) (uuid "ed242271-6278-4e26-8155-dd900f13ca95"))
+	(symbol (lib_id "power:GND") (at 129.54 48.26 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "78b1bdcc-255e-4903-b613-4b5d2ab682cb")
+		(property "Reference" "#PWR02060" (at 129.54 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 129.54 53.34 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 129.54 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 129.54 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "fdbb7574-4dd2-4c7d-b55d-aa1769b93a16"))
+		(instances (project "ayab-esp32p4" (path "/ad16b75f-afc8-4717-a7c6-8dd7b69a18e2/a7e0db0f-e473-44d4-a2fe-681f732aacb2" (reference "#PWR02060") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 139.7 48.26 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d9280437-660c-4149-a04f-29b3aaf48702")
+		(property "Reference" "#PWR02061" (at 139.7 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 139.7 53.34 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 139.7 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 139.7 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "22338e3a-8df7-45b7-99cc-560e8b1d8655"))
+		(instances (project "ayab-esp32p4" (path "/ad16b75f-afc8-4717-a7c6-8dd7b69a18e2/a7e0db0f-e473-44d4-a2fe-681f732aacb2" (reference "#PWR02061") (unit 1))))
+	)
+	(wire (pts (xy 78.74 68.58) (xy 78.74 71.12)) (stroke (width 0) (type default)) (uuid "85f8ac0a-e0ad-4b7a-8fd9-4e90e7e634dc"))
+	(wire (pts (xy 86.36 68.58) (xy 86.36 71.12)) (stroke (width 0) (type default)) (uuid "5dea4fe7-66ca-4e52-b3a7-5bfe6165f2da"))
+	(wire (pts (xy 78.74 71.12) (xy 86.36 71.12)) (stroke (width 0) (type default)) (uuid "3677b815-767f-43b5-9f3a-6866e82dbe22"))
+	(symbol (lib_id "power:GND") (at 86.36 71.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "03fd95fc-a95b-4b0b-ac51-7800bab5e404")
+		(property "Reference" "#PWR02062" (at 86.36 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 86.36 76.2 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 86.36 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 86.36 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "0c6937e2-5294-4d80-b041-0e16539a1797"))
+		(instances (project "ayab-esp32p4" (path "/ad16b75f-afc8-4717-a7c6-8dd7b69a18e2/a7e0db0f-e473-44d4-a2fe-681f732aacb2" (reference "#PWR02062") (unit 1))))
+	)
+	(text "USB DEBUG PORT OF THE ESP32-P4\nPower is not connected: this port does not supply the board.\nWithout function with a Lyra" (exclude_from_sim no) (at 104.14 27.94 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a6779aa9-c260-4295-801e-4c3fbb437eec"))
 	(symbol (lib_id "power:+12V") (at 228.6 127.0 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b0d36a7a-3446-4eac-a90d-fb564be64910")
 		(property "Reference" "#PWR02051" (at 228.6 127.0 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "+12V" (at 224.79 127.0 90) (effects (font (size 1.27 1.27)) (justify left)))
@@ -5664,7 +6428,7 @@
 		(uuid "38b3710b-a618-443c-9f2b-c023ead1b973")
 	)
 	(text "WAVESHARE ESP32-P4-WIFI6-DB-UM OR LUCKFOX LYRA / LYRA PLUS ON SOCKETS\nDSI cable (with touch) and USB connect to the module itself, display power to J206" (exclude_from_sim no) (at 78.74 95.25 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5c0b3c85-cc39-44bd-9622-8e4e1bf6a7e6"))
-	(text "GPIO7/8: I2C bus of the display, touch and audio, kept free\nGPIO24/25: USB debug port of the ESP32-P4, also on J205\nGPIO28/29, GPIO46-48, GPIO51/52: not used, on J205 for expansion\n\nDifferent on the Lyra (numbers = pins of J203/J204):\n1/2 serial console, 6/7 I2C of the touch screen,\n31/32 analog inputs for 1.8V at most, 35 not connected" (exclude_from_sim no) (at 78.74 186.69 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fbd949d1-d2e7-4dbe-b5ab-8abe1e0ffee2"))
+	(text "GPIO7/8: I2C bus of the display, touch and audio, kept free\nGPIO24/25: USB debug port of the ESP32-P4: J207, also on J205\nGPIO28/29, GPIO46-48, GPIO51/52: not used, on J205 for expansion\n\nDifferent on the Lyra (numbers = pins of J203/J204):\n1/2 serial console, 6/7 I2C of the touch screen,\n31/32 analog inputs for 1.8V at most, 35 not connected" (exclude_from_sim no) (at 78.74 186.69 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fbd949d1-d2e7-4dbe-b5ab-8abe1e0ffee2"))
 	(text "ADC1, 0-1.72V\n(Lyra: 1.8V at most)" (exclude_from_sim no) (at 191.77 133.35 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a115d4d4-d38f-45ca-8c0e-2ed017b60518"))
 	(text "BUZZER"
 		(exclude_from_sim no)

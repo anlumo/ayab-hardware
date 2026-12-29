@@ -41,7 +41,7 @@ The sockets J203 and J204 also take a [Luckfox Lyra](https://wiki.luckfox.com/Lu
 
 | Pin | ESP32-P4 | Lyra |
 | --- | --- | --- |
-| 7, 8 | GPIO24, 25 | RM_IO3, RM_IO2 |
+| 7, 8 | GPIO24, 25 | RM_IO3, RM_IO2, also connected to J207 |
 | 9, 10, 11 | GPIO46, 47, 48 | RM_IO29, 30, 31 |
 | 12, 13 | GPIO29, 28 | RM_IO0, RM_IO1: **I2C of the touch screen, do not use** |
 | 14, 15 | GPIO51, 52 | RX and TX of the serial console of Linux (3.3 V) |
@@ -50,6 +50,7 @@ The numbers on the board are the GPIO numbers of the ESP32-P4.
 
 ## What is different
 
+- **The USB socket J207 has no function.** Leave it empty.
 - **The user button does not work,** because the Lyra has nothing at this pin.
 - **The display needs the power supply of the board.** With only the USB cable of the Lyra, there is a diode in the Lyra between USB and the 5 V of the board. That leaves about 4.6 to 4.7 V (estimated), and the display needs at least 4.75 V.
 - USB cable and power supply at the same time are allowed according to the schematic of the Lyra Plus: the same diode keeps the 5 V of the board away from the USB connector.

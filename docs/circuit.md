@@ -167,7 +167,7 @@ Seen from above, with the print on the board upright:
 | all GPIOs | 3.3 V only. They go directly to the chip, without any protection. |
 | GPIO51, 52 | digital or analog (ADC2) |
 | GPIO46 to 48 | get their supply from the internal regulator LDO 4 of the chip, together with the SD card. The firmware has to switch it on before these pins work. |
-| GPIO24, 25 | the USB debug port of the chip. Leave them free if you want to use it. |
+| GPIO24, 25 | connected to the [USB debug port J207](#usb-debug-port-j207). Leave them free if you want to use it. |
 | VIN | the net +12V: about 8.6 V with a 9 V charger. **Never connect it to a GPIO.** |
 | 5 V, 3.3 V | shared with the module and the display. How much current is left was not measured, so use them for small loads only. |
 
@@ -192,6 +192,17 @@ Seen from above, with the print on the board upright:
 - The cable is only about 11 cm long.
 - The display needs 4.75 to 5.30 V and a supply of at least 0.43 A. It shares the 2 A of the converter U601 with the module and the sensors. According to the schematics, it also works with only the USB cable of the module.
 
+## USB debug port J207
+
+A USB-C socket at the upper edge, to the right of the module. It goes directly to the USB unit in the ESP32-P4 that is made for debugging: a debugger (JTAG) and a serial port. The firmware needs no changes for it, and must not use GPIO24 and GPIO25 for anything else.
+
+- **It is not needed for knitting.** The AYAB app and firmware updates use the USB-C socket of the module.
+- It does not supply the board, because its power pins are not connected. The board needs its own supply, or the USB cable of the module.
+- Both USB cables can be connected at the same time.
+- It has no extra protection against static electricity, only the one inside the chip.
+- The same two signals are at J205 pins 7 and 8. Nothing may be connected there while the port is used.
+- It has no function with a Luckfox Lyra.
+
 ## Headers, jumpers and test points
 
 | Header | Pins |
@@ -201,6 +212,7 @@ Seen from above, with the print on the board upright:
 | J803 user I2C (JST SH, 1 mm) | 1 SCL, 2 SDA, 3 supply, 4 ground |
 | J806 `MCP-I2C` | 1 SCL, 2 SDA, 3 supply, 4 ground. This is the bus of the solenoid expander. |
 | J206 | 1 5 V, 2 not used, 3 ground, see [Display power](#display-power-j206) |
+| J207 | USB-C, only for debugging, see [USB debug port](#usb-debug-port-j207) |
 | J605 | + and -, 9 to 12 V, see [Input voltage](#input-voltage) |
 
 | Jumper | As delivered | Changed |

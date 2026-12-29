@@ -69,7 +69,8 @@ No voltage at J605: the charger does not offer 9 V, or did not agree. Try anothe
 3. Connect the display: the DSI cable to the module, the power cable to J206 with **red at 5V RED**.
 4. Connect the charger. The start screen appears.
 5. Measure again: J410 pin 1 between 4.75 and 5.30 V, J806 pin 3 about 3.3 V.
-6. Leave the display on for a few minutes. Check the 5 V again, and the temperature of U601, L601, D601, Q601 and Q604.
+6. Optional: connect J207 to a computer. A device called *USB JTAG/serial debug unit* appears.
+7. Leave the display on for a few minutes. Check the 5 V again, and the temperature of U601, L601, D601, Q601 and Q604.
 
 ## 5. Inputs without the machine
 

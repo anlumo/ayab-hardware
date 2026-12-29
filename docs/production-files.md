@@ -57,7 +57,7 @@ ROTATION = {
     "TSSOP-24_4.4x7.8mm_P0.65mm": 270,
 }
 # Added to the Y position of KiCad, in mm
-MOVE_Y = {"J601": 1.571}
+MOVE_Y = {"J601": 1.571, "J207": -1.571}
 
 with open("assembly/jlcpcb-bom.csv") as f:
     placed = {ref for row in csv.DictReader(f) for ref in row["Designator"].split(",")}

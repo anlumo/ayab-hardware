@@ -27,7 +27,7 @@ J602 and J604 (power connectors of the machine) are in neither list, the project
 
 ## Power
 
-J601 is a USB-C socket for power only, it has no data connection to the module. The computer connects to the USB-C socket of the module.
+J601 is a USB-C socket for power only, it has no data connection to the module. The computer connects to the USB-C socket of the module. J207 is a third USB-C socket, only for [debugging](../docs/circuit.md#usb-debug-port-j207).
 
 - The controller U602 (CH224A) asks the charger for 9V. Nearly every USB PD charger above 15W has that. To ask for 12V instead, cut the solder jumper JP601. Many chargers do not have 12V.
 - Q601 connects the board only after the charger has agreed, and charges the capacitors slowly.
@@ -85,7 +85,7 @@ Compare the placement preview with `placement-check.png`. A part that is turned 
 - Q603: pin 1. There are two orientations in JLCPCB's library for this package.
 - Diodes and LEDs: cathode
 - U602: pin 1
-- J601: the opening has to face the edge of the board
+- J601, J207: the opening has to face the edge of the board
 - J803: the opening has to face the edge of the board
 - J701, J702, J806, L601: the pins have to be on the pads
 
@@ -101,6 +101,7 @@ Compare the placement preview with `placement-check.png`. A part that is turned 
 - Filter capacitors C705 and C706 of the analog sensors sit next to the module.
 - Expansion header J205 with all free GPIOs, VIN, 5V, 3.3V and ground.
 - J206 supplies the display with 5V.
+- J207 is a USB-C socket for the debug port of the ESP32-P4.
 - The sockets also take a Luckfox Lyra or Lyra Plus, see [Luckfox Lyra](../docs/lyra.md).
 
 ## Pin map
@@ -117,6 +118,7 @@ Compare the placement preview with `placement-check.png`. A part that is turned 
 | Buzzer | 50 | |
 | LED red / green / yellow | 31 / 30 / 49 | active low |
 | User button | 20 | active low |
+| USB debug port J207, D- / D+ | 24 / 25 | also on J205 |
 | Expansion header J205 | 24, 25, 28, 29, 46 to 48, 51, 52 | not used by the firmware, see [pins and limits](../docs/circuit.md#expansion-header-j205) |
 
 Not used on purpose: GPIO7/8 (I2C bus of the display, touch and audio).
